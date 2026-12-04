@@ -9,6 +9,7 @@
 3. Lire ce fichier.
 4. Lire `MASTER/MASTER_CONTEXT.md`, `MASTER/MASTER_STATUS.md`, `MASTER/MASTER_RULES.md` et `MASTER/MASTER_DECISIONS.md`.
 5. Lire `MASTER/MASTER_ARCHITECTURE.md`, `MASTER/MASTER_ROADMAP.md`, `MASTER/MASTER_ISSUES.md` et les documents de domaine pertinents avant toute intervention.
+6. Pour clôturer un palier, appliquer `MASTER/MASTER_STAGE_REVIEW.md`.
 
 ## 2. Vérifier avant de travailler
 
@@ -26,6 +27,7 @@
 - `MASTER_ARCHITECTURE.md` : architecture cible, pas preuve d'implémentation.
 - `MASTER_ROADMAP.md` : séquence de travail et critères de sortie.
 - `MASTER_ISSUES.md` : risques, inconnues et blocages.
+- `MASTER_STAGE_REVIEW.md` : méthode obligatoire de bilan et de choix de la suite.
 - Documents de domaine : précisions techniques spécialisées.
 
 En cas de contradiction, ne pas choisir silencieusement : identifier le conflit, vérifier les commits et demander arbitrage au propriétaire si nécessaire. Le statut réel prévaut sur une ambition écrite.
@@ -35,7 +37,7 @@ En cas de contradiction, ne pas choisir silencieusement : identifier le conflit,
 - La branche principale `main` doit rester intacte sans autorisation explicite du propriétaire.
 - Travailler dans une branche dédiée et annoncer clairement son nom.
 - Ne jamais fusionner, supprimer une branche, réécrire l'historique ou effectuer une opération destructive sans autorisation explicite.
-- Ne pas créer de faux projet Unreal, de fichiers factices ou de modules vides pour simuler une avancée.
+- Ne pas créer de faux projet Unreal, de fichiers factices ou de modules vides pour simuler un avancement.
 - Ne pas ajouter de service payant, de serveur obligatoire ou de dépendance lourde sans analyse et décision.
 - Solo au lancement ; aucun multijoueur à implémenter avant validation complète du solo.
 - Respecter les licences, attributions et restrictions des données et ressources tierces.
@@ -76,7 +78,11 @@ Au début d'une nouvelle prise en charge, produire un état bref :
 - prochaine tâche recommandée ;
 - actions qui nécessitent l'accord du propriétaire.
 
-## 8. Limites de transfert
+## 8. Bilan obligatoire à chaque fin de palier
+
+Ne pas se contenter d'annoncer qu'un palier est terminé. Appliquer intégralement `MASTER/MASTER_STAGE_REVIEW.md` : preuves, bilan, plusieurs scénarios possibles pour la suite, comparaison, recommandation argumentée et décision réservée au propriétaire. La recommandation de l'IA est consultative ; elle ne vaut pas autorisation de lancer le palier suivant.
+
+## 9. Limites de transfert
 
 Le dépôt transmet la vision, les décisions, les fichiers versionnés et les preuves qui y sont consignées. Il ne transmet pas automatiquement :
 - les conversations privées ou la mémoire d'une IA ;
