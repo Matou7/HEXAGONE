@@ -43,6 +43,6 @@ Un statut COMPILÉ, TESTÉ ou VALIDÉ exige une preuve : date, commit, environne
 ## Statut I-002, I-003 et phases (référence D-013 active)
 
 - **I-002** : Résolu sur définition géométrique et documentaire (D-013 active : X = 653 332 m, Y = 6 863 241 m, EPSG:2154, bornes X = [652 832 ; 653 832], Y = [6 862 741 ; 6 863 741]), avec **précision absolue du géoréférencement non certifiée**. D-012 marquée Remplacée.
-- **I-003** : Ouverte (ordre officiel : `BD ORTHO` vérifiée avec réserves [preuve `Docs/WORLD/preuves/cpaut.png` archivée ; licence IGN/Cartes.gouv.fr et précision planimétrique absolue restent à vérifier formellement], `BD TOPO` non vérifiée, `LiDAR HD` non vérifiée, `OSM` non vérifiée ; `RGE ALTI` traité comme source complémentaire éventuelle après ce cadre).
+- **I-003** : Ouverte (ordre officiel : `BD ORTHO` vérifiée avec réserves [preuve `Docs/WORLD/preuves/cpaut.png` archivée ; audit Docs/WORLD/preuves/AUDIT_BD_ORTHO.md et Licence Ouverte Etalab 2.0 documentés ; précision planimétrique absolue locale reste non certifiée], `BD TOPO` non vérifiée, `LiDAR HD` non vérifiée, `OSM` non vérifiée ; `RGE ALTI` traité comme source complémentaire éventuelle après ce cadre).
 - **Phase 0** : Ouverte. **Phase 1** : Non démarrée. Aucun téléchargement, aucune modélisation, aucun import Unreal Engine.
 
