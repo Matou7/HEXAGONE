@@ -1,0 +1,28 @@
+# Unreal Engine — fichiers générés
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+.vscode/
+*.sln
+*.suo
+*.user
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.VC.opendb
+
+# Blender et temporaires
+*.blend1
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+
+# Secrets et configurations locales
+.env
+.env.*
+!.env.example
+*.pem
+*.key
