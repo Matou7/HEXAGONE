@@ -33,8 +33,7 @@ Les décisions sont ajoutées sans effacer l'historique. Une décision remplacé
   - Emprise : 1 000 m x 1 000 m
 - **Preuves et coordonnées brutes conservées** :
   - Source orthophotographique locale : BD ORTHO® RVB (IGNF_BD-ORTHO), couche Photographies aériennes sur Cartes.gouv.fr, prise de vue locale confirmée au 27/08/2024 (dans la fenêtre d'acquisition août 2024 sur Paris 75), résolution native locale 20 cm (cpaut.jpg).
-  - Centre ajusté du bassin (8 points, méthode de Kasa) : X = 653 332,27 m ; Y = 6 863 241,13 m (rayon 10,69 m, diamètre 21,39 m, écart-type d'échantillon 
--1 des résidus radiaux ≈ 0,063 m).
+  - Centre ajusté du bassin (8 points, méthode de Kasa) : X = 653 332,27 m ; Y = 6 863 241,13 m (rayon 10,69 m, diamètre 21,39 m, écart-type empirique des résidus radiaux (calculé avec n−1 au dénominateur) ≈ 0,063 m).
   - Repère central / piédestal (centre.jpg) : X = 653 332,09 m ; Y = 6 863 240,05 m.
   - 8 points relevés sur le contour du bassin (EPSG:2154) :
     1. Gauche : X = 653 323,97 m ; Y = 6 863 248,01 m (gauche_2.jpg)
@@ -53,3 +52,4 @@ Les décisions sont ajoutées sans effacer l'historique. Une décision remplacé
 ## Format d'une nouvelle décision
 Identifiant, date, contexte, options, choix, conséquences, coûts, risques et critères de réexamen.
 - **Tracabilite BD ORTHO (27/08/2024, 20 cm)** : couche Photographies aeriennes (BD ORTHO RVB / IGNF_BD-ORTHO) interrogee sur Cartes.gouv.fr ; capture locale cpaut.jpg mentionnee dans les echanges mais non encore versionnee dans l'arborescence du depot (preuve locale a archiver si besoin d'autonomie hors conversation).
+- **Traçabilité BD ORTHO (27/08/2024, 20 cm)** : couche Photographies aériennes (BD ORTHO® RVB / IGNF_BD-ORTHO) interrogée sur Cartes.gouv.fr ; preuve locale cpaut.jpg citée lors de la vérification mais non encore versionnée dans le dépôt (à archiver si autonomie requise hors session).
