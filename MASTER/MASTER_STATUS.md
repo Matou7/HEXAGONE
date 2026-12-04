@@ -7,7 +7,7 @@
 - [x] Vision, contraintes, architecture cible et gouvernance documentées.
 - [x] Procédure de transmission inter-IA ajoutée au dépôt.
 - [x] Méthode de bilan et d'orientation stratégique en fin de palier documentée.
-- [x] Contrôle GitHub Actions du dépôt vérifié avec un résultat enregistré. (Run #22 SUCCESS sur commit 784eb7d — contrôle documentaire uniquement ; ne valide ni la géographie ni le fonctionnement du jeu).
+- [x] Contrôle GitHub Actions du dépôt vérifié avec un résultat enregistré. (Run #26 `SUCCESS` sur commit `4e8db7b`, après Run #25 `SUCCESS` sur commit `235ab5e` — contrôle strictement documentaire de présence/non-vacuité des fichiers requis et d'absence de marqueurs de conflit ; ne valide ni la géographie, ni la licence/précision des données, ni le fonctionnement du jeu).
 - [ ] Version exacte d'Unreal Engine choisie.
 - [ ] Projet Unreal créé.
 - [ ] Prototype jouable de la zone pilote.
