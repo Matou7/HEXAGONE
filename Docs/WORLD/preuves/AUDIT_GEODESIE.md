@@ -1,0 +1,17 @@
+# Audit transversal — Géodésie et points de contrôle indépendants (Référence D-013)
+
+- **Emprise active (D-013) :** centre `X = 653 332 m`, `Y = 6 863 241 m`, `EPSG:2154`, bornes `X = [652 832 ; 653 832]`, `Y = [6 862 741 ; 6 863 741]`, `1 000 m × 1 000 m` (Paris 75011 / Place de la République).
+- **Rôle transversal :** évaluer un ancrage absolu indépendant (distinct des écarts relatifs entre `BD ORTHO`, `BD TOPO`, `LiDAR HD` et `OSM` qui peuvent partager un même décalage).
+- **Statut de qualification :** Non vérifiée (protocole d'audit initialisé ; aucun repère géodésique ou de nivellement encore identifié ni relevé sur `D-013`).
+
+## 1. Niveaux de preuve exiges
+- **1. Produit national documenté :** spécifications officielles, systèmes de référence (`EPSG:2154` / `IGN69`) et licences décrits.
+- **2. Disponibilité locale confirmée :** identification de repères / points d'appui pertinents autour de `D-013`, accessibilité et présence physique éventuelle constatées.
+- **3. Qualité locale évaluée :** précision du repère jugée suffisante pour contrôler l'orthophoto / socle, méthode de comparaison indépendante consignée et limites explicitées sans prétendre à une certification si les conditions ne sont pas réunies.
+
+## 2. Protocole d'audit géodésique sur D-013
+- **Étape 1 — Identification :** repérer les repères géodésiques / nivellement IGN pertinents à proximité de `D-013` (sans téléchargement massif ni import Unreal Engine 5).
+- **Étape 2 — Référentiel et qualité :** vérifier coordonnées, CRS (`EPSG:2154` / `IGN69`) et classe/précision officielle de chaque repère.
+- **Étape 3 — Accessibilité et présence :** évaluer l'accessibilité et l'état/présence physique éventuelle sur le terrain.
+- **Étape 4 — Adéquation au contrôle :** vérifier si la précision du point de contrôle est compatible avec le contrôle de `BD ORTHO` (`20 cm`) et du socle.
+- **Étape 5 — Méthode et limites :** définir la méthode de comparaison indépendante et consigner les écarts ainsi que les limites (aucune certification absolue si les critères de précision ou de preuve ne sont pas réunis).
