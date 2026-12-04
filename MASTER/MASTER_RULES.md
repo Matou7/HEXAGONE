@@ -21,6 +21,14 @@
 - Demander au propriétaire les autorisations externes nécessaires ; ne jamais stocker de secrets dans Git.
 - Mettre à jour les documents MASTER affectés à chaque évolution substantielle.
 
+## Bilan et orientation après chaque palier
+- Chaque fin de palier doit produire un bilan factuel appuyé par des preuves.
+- L'IA doit étudier plusieurs suites possibles, comparer bénéfices, coûts, risques, dépendances et cohérence avec la vision.
+- L'IA doit désigner une recommandation principale et justifier pourquoi elle est la plus pertinente à ce stade.
+- Les alternatives et leurs limites doivent rester visibles ; ne pas orienter artificiellement vers une option.
+- La recommandation ne constitue jamais une autorisation : le propriétaire choisit et valide le démarrage du palier suivant.
+- Utiliser `MASTER/MASTER_STAGE_REVIEW.md` et compléter le modèle de passation.
+
 ## Ressources
 Vérifier licence, attribution, provenance et restrictions. Ne publier aucun secret, donnée personnelle, clé ou ressource protégée. Un dépôt public ne rend pas les contenus libres de réutilisation.
 
