@@ -11,6 +11,7 @@ Les décisions sont ajoutées sans effacer l'historique. Une décision remplacé
 | D-005 | 2026-12-04 | Unreal Engine 5 envisagé, version exacte à confirmer | Prototype préalable | À confirmer |
 | D-006 | 2026-12-04 | Budget initial cible 0 €, sans serveur payant obligatoire pour le solo | Contrainte économique | Actif |
 | D-007 | 2026-12-04 | Dépôt documentaire uniquement, sans projet moteur factice | Éviter toute fausse déclaration | Actif |
+| D-008 | 2026-12-04 | Le dépôt doit permettre une reprise par une autre IA sans dépendre de la conversation précédente ; la transmission est documentée et soumise aux mêmes règles de preuve que le reste du projet | Continuité, portabilité et indépendance vis-à-vis d'un assistant | Actif |
 
 ## Format d'une nouvelle décision
 Identifiant, date, contexte, options, choix, conséquences, coûts, risques et critères de réexamen.
