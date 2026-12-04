@@ -28,7 +28,7 @@ Les décisions sont ajoutées sans effacer l'historique. Une décision remplacé
   - Bornes Y : [6 862 741 ; 6 863 741]
   - Emprise : 1 000 m x 1 000 m
 - **Preuves et coordonnées brutes conservées** :
-  - Source orthophotographique locale : BD ORTHO® RVB (IGNF_BD-ORTHO), couche Photographies aériennes sur Cartes.gouv.fr, prise de vue locale 27/08/2024, résolution native locale 20 cm (cpaut.jpg, non versionnée dans le dépôt).
+  - Source orthophotographique locale : BD ORTHO® RVB (IGNF_BD-ORTHO), couche Photographies aériennes sur Cartes.gouv.fr, prise de vue locale 27/08/2024, résolution native locale 20 cm (capture d'origine `cpaut.jpg` archivée dans le dépôt sous `Docs/WORLD/preuves/cpaut.png`, SHA-256 : `7e4a73b7f01c2dd6146c50218a08bb1efd4327267956e974b34dce7c1ca6f251`).
   - Centre ajusté du bassin (8 points, méthode de Kasa) : X = 653 332,27 m ; Y = 6 863 241,13 m (rayon 10,69 m, diamètre 21,39 m, écart-type empirique des résidus radiaux calculé avec n−1 au dénominateur ≈ 0,063 m).
   - Repère central / piédestal (centre.jpg) : X = 653 332,09 m ; Y = 6 863 240,05 m.
   - 8 points relevés sur le contour du bassin (EPSG:2154) :
@@ -47,3 +47,4 @@ Les décisions sont ajoutées sans effacer l'historique. Une décision remplacé
 
 ## Format d'une nouvelle décision
 Identifiant, date, contexte, options, choix, conséquences, coûts, risques et critères de réexamen.
+
