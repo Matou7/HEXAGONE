@@ -15,3 +15,11 @@
 - **Étape 3 — Accessibilité et présence :** évaluer l'accessibilité et l'état/présence physique éventuelle sur le terrain.
 - **Étape 4 — Adéquation au contrôle :** vérifier si la précision du point de contrôle est compatible avec le contrôle de `BD ORTHO` (`20 cm`) et du socle.
 - **Étape 5 — Méthode et limites :** définir la méthode de comparaison indépendante et consigner les écarts ainsi que les limites (aucune certification absolue si les critères de précision ou de preuve ne sont pas réunis).
+
+## 3. Relevé des repères IGN consultés autour de D-013
+- **Emprise de recherche :** `X = [652 832 ; 653 832]`, `Y = [6 862 741 ; 6 863 741]` (`EPSG:2154` / `IGN69`) et abords immédiats de la Place de la République (Paris 75011).
+- **Consultation :** fiches officielles IGN (Réseau Géodésique Français / Nivellement Général de la France via `cartes.gouv.fr` / fiches signalétiques IGN), sans téléchargement massif.
+
+| Identifiant / Matricule | Type (Planimétrie XY / Nivellement Z) | Coordonnées & CRS (`EPSG:2154` / `IGN69`) | Précision officielle | État fiche & visibilité `cpaut.png` | Exploitabilité et limites |
+|---|---|---|---|---|---|
+| *Aucun repère encore consigné* | À relever | À relever | À relever | À vérifier | Protocole initialisé ; aucune certification absolue tant que les fiches ne sont pas archivées |
