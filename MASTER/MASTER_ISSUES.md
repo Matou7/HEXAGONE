@@ -21,7 +21,9 @@ Ordre d'examen obligatoire : **BD ORTHO** -> **BD TOPO** -> **LiDAR HD** -> **OS
 
 | Source | Rôle prévu | Statut actuel | Critères à vérifier sur D-013 |
 |---|---|---|---|
-| BD ORTHO | Référence visuelle | À finaliser | Preuve cpaut.jpg / métadonnées exactes de couche, date/résolution locale (20 cm), réserve géoréférencement absolu |
+| BD ORTHO | Référence visuelle | À finaliser (identifiée, non validée) | Preuve cpaut.jpg absente du dépôt, date locale 27/08/2024 et résolution native locale 20 cm annoncées, précision absolue du géoréférencement non certifiée |
 | BD TOPO | Structure urbaine (bâtiments, routes, infrastructures) | Non vérifiée | Licence, millésime/date, couverture EPSG:2154, précision, disponibilité réelle |
 | LiDAR HD | Relief, surfaces et hauteurs | Non vérifiée | Licence, date d'acquisition, couverture dalles 1 km², densité/classification, CRS EPSG:2154, disponibilité réelle |
 | OSM | Complément urbain et objets manquants | Non vérifiée | Licence ODbL / attribution, date d'extraction, couverture, précision relative, disponibilité réelle |
+
+- **Source complémentaire éventuelle (RGE ALTI)** : à examiner uniquement comme complément altimétrique après le cycle principal BD ORTHO → BD TOPO → LiDAR HD → OSM ; la géodésie sert de contrôle transversal de l'ancrage et des référentiels.

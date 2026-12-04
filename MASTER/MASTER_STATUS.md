@@ -43,5 +43,5 @@ Un statut COMPILÉ, TESTÉ ou VALIDÉ exige une preuve : date, commit, environne
 ## Statut I-002, I-003 et phases (référence D-013 active)
 
 - **I-002** : Résolu sur définition géométrique et documentaire (D-013 active : X = 653 332 m, Y = 6 863 241 m, EPSG:2154, bornes X = [652 832 ; 653 832], Y = [6 862 741 ; 6 863 741]), avec **précision absolue du géoréférencement non certifiée**. D-012 marquée Remplacée.
-- **I-003** : Ouverte (OSM, BD TOPO, RGE ALTI, LiDAR HD en statut NON VÉRIFIÉ).
+- **I-003** : Ouverte (ordre officiel : BD ORTHO à finaliser, BD TOPO non vérifiée, LiDAR HD non vérifiée, OSM non vérifiée ; RGE ALTI traité comme source complémentaire éventuelle à examiner après ce cadre).
 - **Phase 0** : Ouverte. **Phase 1** : Non démarrée. Aucun téléchargement, aucune modélisation, aucun import Unreal Engine.
