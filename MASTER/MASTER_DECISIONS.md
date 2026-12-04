@@ -45,6 +45,7 @@ Les décisions sont ajoutées sans effacer l'historique. Une décision remplacé
 
 
 
+
 - **Traçabilité et limites de la preuve BD ORTHO** : couche Photographies aériennes (BD ORTHO® RVB / IGNF_BD-ORTHO, IGN / Cartes.gouv.fr), prise de vue locale 27/08/2024 et résolution native locale 20 cm ; capture locale cpaut.jpg non encore archivée dans le dépôt (à placer dans un dossier de preuves dédié, ex. Docs/WORLD/preuves/cpaut.jpg, dès que disponible sur disque ; les métadonnées exactes de la couche utilisée restent à consigner pour autonomie hors session). La date, la résolution native locale et la cohérence interne du cercle (≈ 0,063 m) ne certifient pas la précision planimétrique absolue du géoréférencement.
 
 ## Format d'une nouvelle décision
