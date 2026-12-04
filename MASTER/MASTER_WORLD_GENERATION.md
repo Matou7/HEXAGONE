@@ -19,3 +19,8 @@ OpenStreetMap peut être étudié. Avant extraction ou redistribution, vérifier
 Vérifier connexions des rues, accès, collisions, pentes, intersections, trottoirs, repères d'orientation et continuité entre cellules. Distinguer géométrie réelle, adaptée et invention fictionnelle. Versionner paramètres et sources.
 
 Aucun générateur n'est implémenté ici. PCG est une piste à prototyper, pas une solution automatique complète.
+## Emprise officielle et source orthophotographique (D-013 active)
+
+- **Centre actif (D-013 — Option 2 / Variante B)** : X = 653 332 m ; Y = 6 863 241 m (EPSG:2154 ; D-012 marquée Remplacée).
+- **Bornes du carré (1 000 m x 1 000 m)** : X = [652 832 ; 653 832] ; Y = [6 862 741 ; 6 863 741].
+- **Source orthophotographique** : BD ORTHO® RVB (IGNF_BD-ORTHO), prise de vue locale 27/08/2024, résolution native locale 20 cm (cpaut.jpg). Précision absolue du géoréférencement non certifiée.

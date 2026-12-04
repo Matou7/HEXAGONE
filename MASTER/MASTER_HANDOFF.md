@@ -94,3 +94,5 @@ Le dépôt transmet la vision, les décisions, les fichiers versionnés et les p
 Le propriétaire doit fournir ou autoriser séparément tout accès externe nécessaire. Ne jamais demander ni enregistrer de mot de passe ou secret dans le dépôt.
 
 **Règle finale :** une IA entrante doit d'abord comprendre et vérifier, ensuite seulement proposer ou modifier.
+
+- **Référence active (D-013)** : X = 653 332 m, Y = 6 863 241 m, EPSG:2154, bornes X = [652 832 ; 653 832], Y = [6 862 741 ; 6 863 741] (D-012 marquée Remplacée). I-002 résolue sur définition géométrique/documentaire (précision absolue du géoréférencement non certifiée) ; I-003 ouverte ; Phase 0 ouverte ; Phase 1 non démarrée ; aucun téléchargement ni import Unreal Engine.

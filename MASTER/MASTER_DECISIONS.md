@@ -14,5 +14,30 @@ Les décisions sont ajoutées sans effacer l'historique. Une décision remplacé
 | D-008 | 2026-12-04 | Le dépôt doit permettre une reprise par une autre IA sans dépendre de la conversation précédente ; la transmission est documentée et soumise aux mêmes règles de preuve que le reste du projet | Continuité, portabilité et indépendance vis-à-vis d'un assistant | Actif |
 | D-009 | 2026-12-04 | Chaque fin de palier doit inclure un bilan factuel, plusieurs scénarios possibles pour la suite et une recommandation argumentée ; le propriétaire conserve la décision finale | Orienter le développement sans automatiser les choix stratégiques | Actif |
 
+## Décision D-013 (Active — Option 2 / Variante B)
+
+- **Identifiant / Date** : D-013 — 2026-12-04
+- **Contexte** : Remplacement de D-012 (X=653335, Y=6863230), décalée d'environ 11,46 m (ΔX ≈ -2,73 m, ΔY ≈ +11,13 m) par rapport au centre du bassin circulaire relevé sur BD ORTHO® RVB (IGNF_BD-ORTHO) à la place de la République.
+- **Choix** : **Option 2 / Variante B** validée (D-012 marquée Remplacée dans l'historique ; D-013 Active).
+  - Centre actif : X = 653 332 m ; Y = 6 863 241 m
+  - CRS : EPSG:2154 (RGF93 / Lambert-93)
+  - Bornes X : [652 832 ; 653 832]
+  - Bornes Y : [6 862 741 ; 6 863 741]
+  - Emprise : 1 000 m x 1 000 m
+- **Preuves et coordonnées brutes conservées** :
+  - Source orthophotographique locale : BD ORTHO® RVB (IGNF_BD-ORTHO), couche Photographies aériennes sur Cartes.gouv.fr, prise de vue locale 27/08/2024, résolution native locale 20 cm (cpaut.jpg, non versionnée dans le dépôt).
+  - Centre ajusté du bassin (8 points, méthode de Kasa) : X = 653 332,27 m ; Y = 6 863 241,13 m (rayon 10,69 m, diamètre 21,39 m, écart-type empirique des résidus radiaux calculé avec n−1 au dénominateur ≈ 0,063 m).
+  - Repère central / piédestal (centre.jpg) : X = 653 332,09 m ; Y = 6 863 240,05 m.
+  - 8 points relevés sur le contour du bassin (EPSG:2154) :
+    1. Gauche : X = 653 323,97 m ; Y = 6 863 248,01 m (gauche_2.jpg)
+    2. Haut : X = 653 340,72 m ; Y = 6 863 247,67 m (haut_2.jpg)
+    3. Bas : X = 653 324,67 m ; Y = 6 863 233,61 m (as_2.jpg)
+    4. Droite : X = 653 338,81 m ; Y = 6 863 232,54 m (droite_2.jpg)
+    5. Haut-Droite : X = 653 342,81 m ; Y = 6 863 242,78 m (diagonale en haut a droite entre haut et droite.jpg)
+    6. Bas-Droite : X = 653 332,96 m ; Y = 6 863 230,53 m (diagonale en bas a droite entre droite et bas .jpg)
+    7. Bas-Gauche : X = 653 321,89 m ; Y = 6 863 238,67 m (diagonale en bas a gauche entre bas et gauche.jpg)
+    8. Haut-Gauche : X = 653 331,70 m ; Y = 6 863 251,75 m (diagonale en haut a gauche entre gauche et haut.jpg)
+- **Précautions et réserves** : ≈ 0,063 m reflète la cohérence interne du cercle ajusté, non la précision absolue du géoréférencement ; bassin retenu comme repère physique ; précision absolue du géoréférencement non certifiée.
+
 ## Format d'une nouvelle décision
 Identifiant, date, contexte, options, choix, conséquences, coûts, risques et critères de réexamen.

@@ -65,3 +65,5 @@ La procédure de transmission inter-IA est documentée, mais son efficacité n'a
 ## Règle absolue
 
 Ne transforme jamais une intention en fait. Si tu ne peux pas vérifier une information, écris clairement **NON VÉRIFIÉ** et indique ce qu'il faudrait pour la vérifier.
+
+- **Référence active (D-013)** : X = 653 332 m, Y = 6 863 241 m, EPSG:2154, bornes X = [652 832 ; 653 832], Y = [6 862 741 ; 6 863 741] (D-012 marquée Remplacée). I-002 résolue sur définition géométrique/documentaire (précision absolue du géoréférencement non certifiée) ; I-003 ouverte ; Phase 0 ouverte ; Phase 1 non démarrée ; aucun téléchargement ni import Unreal Engine.

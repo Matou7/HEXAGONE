@@ -40,3 +40,8 @@ Le bilan stratégique de fin de palier est défini dans `MASTER/MASTER_STAGE_REV
 Ne pas déclarer ces procédures testées ou validées avant un essai réel.
 
 Un statut COMPILÉ, TESTÉ ou VALIDÉ exige une preuve : date, commit, environnement, version, commande/procédure et résultat. Sans preuve, ne pas revendiquer ce statut.
+## Statut I-002, I-003 et phases (référence D-013 active)
+
+- **I-002** : Résolu sur définition géométrique et documentaire (D-013 active : X = 653 332 m, Y = 6 863 241 m, EPSG:2154, bornes X = [652 832 ; 653 832], Y = [6 862 741 ; 6 863 741]), avec **précision absolue du géoréférencement non certifiée**. D-012 marquée Remplacée.
+- **I-003** : Ouverte (OSM, BD TOPO, RGE ALTI, LiDAR HD en statut NON VÉRIFIÉ).
+- **Phase 0** : Ouverte. **Phase 1** : Non démarrée. Aucun téléchargement, aucune modélisation, aucun import Unreal Engine.

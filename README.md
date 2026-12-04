@@ -59,3 +59,5 @@ Toute modification substantielle doit être proposée dans une branche dédiée 
 ## Licence
 
 Aucune licence globale du projet n'est encore choisie. Ne pas supposer que le contenu est libre de réutilisation. Toute donnée ou ressource tierce doit conserver sa provenance et ses conditions d'utilisation.
+
+- **Référence active (D-013)** : X = 653 332 m, Y = 6 863 241 m, EPSG:2154, bornes X = [652 832 ; 653 832], Y = [6 862 741 ; 6 863 741] (D-012 marquée Remplacée). I-002 résolue sur définition géométrique/documentaire (précision absolue du géoréférencement non certifiée) ; I-003 ouverte ; Phase 0 ouverte ; Phase 1 non démarrée ; aucun téléchargement ni import Unreal Engine.
