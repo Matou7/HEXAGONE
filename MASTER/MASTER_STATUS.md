@@ -1,4 +1,4 @@
-﻿# MASTER_STATUS — État officiel
+# MASTER_STATUS — État officiel
 
 **Mise à jour :** 2026-12-04 — **État global : CONCEPTION**
 
