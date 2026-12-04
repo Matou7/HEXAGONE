@@ -13,6 +13,7 @@ Les décisions sont ajoutées sans effacer l'historique. Une décision remplacé
 | D-007 | 2026-12-04 | Dépôt documentaire uniquement, sans projet moteur factice | Éviter toute fausse déclaration | Actif |
 | D-008 | 2026-12-04 | Le dépôt doit permettre une reprise par une autre IA sans dépendre de la conversation précédente ; la transmission est documentée et soumise aux mêmes règles de preuve que le reste du projet | Continuité, portabilité et indépendance vis-à-vis d'un assistant | Actif |
 | D-009 | 2026-12-04 | Chaque fin de palier doit inclure un bilan factuel, plusieurs scénarios possibles pour la suite et une recommandation argumentée ; le propriétaire conserve la décision finale | Orienter le développement sans automatiser les choix stratégiques | Actif |
+| D-012 | 2026-12-04 | Emprise métrique officielle du snapshot pilote en RGF93 / Lambert-93 (EPSG:2154) : centre monument République (X=653335, Y=6863230), bornes X=[652835..653835], Y=[6862730..6863730] (carré de 1 000 m × 1 000 m) | Remplacée par D-013 (Option 2 / Variante B) | Remplacée |
 
 ## Décision D-013 (Active — Option 2 / Variante B)
 
@@ -31,7 +32,7 @@ Les décisions sont ajoutées sans effacer l'historique. Une décision remplacé
   - 8 points relevés sur le contour du bassin (EPSG:2154) :
     1. Gauche : X = 653 323,97 m ; Y = 6 863 248,01 m (gauche_2.jpg)
     2. Haut : X = 653 340,72 m ; Y = 6 863 247,67 m (haut_2.jpg)
-    3. Bas : X = 653 324,67 m ; Y = 6 863 233,61 m (as_2.jpg)
+    3. Bas : X = 653 324,67 m ; Y = 6 863 233,61 m (bas_2.jpg)
     4. Droite : X = 653 338,81 m ; Y = 6 863 232,54 m (droite_2.jpg)
     5. Haut-Droite : X = 653 342,81 m ; Y = 6 863 242,78 m (diagonale en haut a droite entre haut et droite.jpg)
     6. Bas-Droite : X = 653 332,96 m ; Y = 6 863 230,53 m (diagonale en bas a droite entre droite et bas .jpg)
@@ -41,3 +42,4 @@ Les décisions sont ajoutées sans effacer l'historique. Une décision remplacé
 
 ## Format d'une nouvelle décision
 Identifiant, date, contexte, options, choix, conséquences, coûts, risques et critères de réexamen.
+- **Traçabilité BD ORTHO (27/08/2024, 20 cm)** : couche Photographies aériennes (BD ORTHO® RVB / IGNF_BD-ORTHO) interrogée sur Cartes.gouv.fr ; preuve locale cpaut.jpg citée lors de la vérification mais non encore versionnée dans le dépôt (à archiver si autonomie requise hors session).

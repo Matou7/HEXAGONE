@@ -22,3 +22,8 @@ Régression, sauvegardes, performances, stabilité et expérience. **Sortie :** 
 
 ## Plus tard
 Évaluer le multijoueur seulement après validation du solo. Aucun réseau dans le socle initial.
+## Cadrage actif — D-013 (Phase 0 ouverte, Phase 1 non démarrée)
+
+- **Référence active (D-013 — Option 2 / Variante B)** : centre X = 653 332 m, Y = 6 863 241 m (EPSG:2154), bornes X = [652 832 ; 653 832], Y = [6 862 741 ; 6 863 741], emprise 1 000 m x 1 000 m (D-012 marquée Remplacée).
+- **État des issues** : I-002 résolue sur définition géométrique et documentaire (précision absolue du géoréférencement non certifiée) ; I-003 ouverte (vérification prioritaire de la disponibilité réelle des dalles LiDAR HD sur l'emprise officielle).
+- **Garde-fous** : aucun téléchargement sans autorisation explicite, aucune modélisation, aucun import Unreal Engine, Phase 1 non démarrée.
