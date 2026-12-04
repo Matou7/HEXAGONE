@@ -1,0 +1,54 @@
+name: Contrôles documentaires
+
+on:
+  push:
+    paths:
+      - '**.md'
+      - '.gitignore'
+      - '.github/workflows/docs-check.yml'
+  pull_request:
+    paths:
+      - '**.md'
+      - '.gitignore'
+      - '.github/workflows/docs-check.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  documentation:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Récupérer le dépôt
+        uses: actions/checkout@v4
+      - name: Vérifier les fichiers de référence
+        shell: bash
+        run: |
+          set -euo pipefail
+          required=(
+            README.md
+            MASTER/MASTER_CONTEXT.md
+            MASTER/MASTER_STATUS.md
+            MASTER/MASTER_ARCHITECTURE.md
+            MASTER/MASTER_ROADMAP.md
+            MASTER/MASTER_HANDOFF.md
+            MASTER/MASTER_RULES.md
+            MASTER/MASTER_DECISIONS.md
+            MASTER/MASTER_ISSUES.md
+            MASTER/MASTER_WORLD_STREAMING.md
+            MASTER/MASTER_WORLD_GENERATION.md
+            MASTER/MASTER_WORLD_PERSISTENCE.md
+            MASTER/MASTER_PERFORMANCE.md
+          )
+          for file in "${required[@]}"; do
+            test -s "$file" || { echo "Fichier absent ou vide : $file"; exit 1; }
+          done
+      - name: Détecter les marqueurs de conflit
+        shell: bash
+        run: |
+          if grep -R -n -E '^(<<<<<<< |=======|>>>>>>> )' --include='*.md' .; then
+            echo "Marqueur de conflit détecté."
+            exit 1
+          fi
+          echo "Aucun marqueur de conflit détecté."
