@@ -14,3 +14,14 @@
 | I-010 | Coût de production | Volume d'actifs sous-estimé | Construire une tranche verticale | Ouvert |
 
 Aucun risque n'est clos sans preuve de résolution ou acceptation explicite.
+
+## Cadre d'audit I-003 (carré D-013 : X = [652 832 ; 653 832], Y = [6 862 741 ; 6 863 741], EPSG:2154)
+
+Ordre d'examen obligatoire : **BD ORTHO** -> **BD TOPO** -> **LiDAR HD** -> **OSM**. Chaque source doit être qualifiée selon sa licence, sa date, sa couverture, sa précision, son CRS et sa disponibilité réelle sur le carré pilote, vers l'un des états : VÉRIFIÉE, VÉRIFIÉE AVEC RÉSERVES ou REJETÉE (aucun téléchargement ni modification de données lors de cet audit).
+
+| Source | Rôle prévu | Statut actuel | Critères à vérifier sur D-013 |
+|---|---|---|---|
+| BD ORTHO | Référence visuelle | À finaliser | Preuve cpaut.jpg / métadonnées exactes de couche, date/résolution locale (20 cm), réserve géoréférencement absolu |
+| BD TOPO | Structure urbaine (bâtiments, routes, infrastructures) | Non vérifiée | Licence, millésime/date, couverture EPSG:2154, précision, disponibilité réelle |
+| LiDAR HD | Relief, surfaces et hauteurs | Non vérifiée | Licence, date d'acquisition, couverture dalles 1 km², densité/classification, CRS EPSG:2154, disponibilité réelle |
+| OSM | Complément urbain et objets manquants | Non vérifiée | Licence ODbL / attribution, date d'extraction, couverture, précision relative, disponibilité réelle |

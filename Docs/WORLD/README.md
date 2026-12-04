@@ -11,3 +11,4 @@ La zone pilote est la place de la République. L'extension vers le canal Saint-M
 - **Zone A — Cœur du prototype (priorité absolue) :** place de la République, monument, esplanade, chaussées et façades immédiates (premier greybox jouable).
 - **Zone B — Environnement périphérique :** premiers îlots, rues adjacentes et carrefours bornés (géométrie simplifiée).
 - **Zone C — Extension future :** canal Saint-Martin (exclu de la première construction).
+- **Audit I-003 :** vérifier licence, date, couverture, précision, CRS (EPSG:2154) et disponibilité réelle sur le carré D-013 dans l'ordre BD ORTHO → BD TOPO → LiDAR HD → OSM, sans téléchargement.
