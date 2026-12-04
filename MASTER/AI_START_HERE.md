@@ -31,6 +31,8 @@ Tu reprends un projet de jeu vidéo original nommé **HEXAGONE**. Tu n'es pas su
 
 Le projet est au stade **CONCEPTION / documentation**. Aucun projet Unreal opérationnel, aucune scène jouable, aucune mécanique de jeu ni compilation ne sont attestés dans le dépôt à ce stade. Le statut doit être revérifié à partir du commit courant : ce résumé n'autorise pas à ignorer d'éventuelles évolutions ultérieures.
 
+Référence active D-013 (X = 653 332 m, Y = 6 863 241 m, EPSG:2154, bornes X = [652 832 ; 653 832], Y = [6 862 741 ; 6 863 741], emprise 1 000 m × 1 000 m ; D-012 marquée Remplacée). I-002 est résolue sur définition géométrique et documentaire (précision absolue du géoréférencement non certifiée) ; I-003 est ouverte ; Phase 0 ouverte ; Phase 1 non démarrée ; aucun téléchargement ni import Unreal Engine.
+
 La procédure de transmission inter-IA est documentée, mais son efficacité n'a pas encore été testée par une IA indépendante.
 
 ## Contraintes à ne pas violer
@@ -66,4 +68,3 @@ La procédure de transmission inter-IA est documentée, mais son efficacité n'a
 
 Ne transforme jamais une intention en fait. Si tu ne peux pas vérifier une information, écris clairement **NON VÉRIFIÉ** et indique ce qu'il faudrait pour la vérifier.
 
-- **Référence active (D-013)** : X = 653 332 m, Y = 6 863 241 m, EPSG:2154, bornes X = [652 832 ; 653 832], Y = [6 862 741 ; 6 863 741] (D-012 marquée Remplacée). I-002 résolue sur définition géométrique/documentaire (précision absolue du géoréférencement non certifiée) ; I-003 ouverte ; Phase 0 ouverte ; Phase 1 non démarrée ; aucun téléchargement ni import Unreal Engine.

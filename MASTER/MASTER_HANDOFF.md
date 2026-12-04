@@ -93,6 +93,11 @@ Le dépôt transmet la vision, les décisions, les fichiers versionnés et les p
 
 Le propriétaire doit fournir ou autoriser séparément tout accès externe nécessaire. Ne jamais demander ni enregistrer de mot de passe ou secret dans le dépôt.
 
+## Directives de reprise et interdictions (référence D-013 active)
+
+- Utiliser D-013 active (X = 653 332 m, Y = 6 863 241 m, EPSG:2154, bornes X = [652 832 ; 653 832], Y = [6 862 741 ; 6 863 741], emprise 1 000 m × 1 000 m) ; D-012 est marquée Remplacée ; D-010 et D-011 sont conservées dans l'historique des décisions.
+- Reprendre I-003 sans rouvrir I-002 (résolue sur définition géométrique et documentaire ; précision absolue du géoréférencement non certifiée) ; vérifier en premier la disponibilité réelle des données géographiques sur le carré D-013 (géodésie puis LiDAR HD).
+- **Interdictions** : aucun téléchargement sans autorisation explicite, aucun démarrage de la Phase 1, aucun import Unreal Engine, aucune modification de main sans accord explicite.
+
 **Règle finale :** une IA entrante doit d'abord comprendre et vérifier, ensuite seulement proposer ou modifier.
 
-- **Référence active (D-013)** : X = 653 332 m, Y = 6 863 241 m, EPSG:2154, bornes X = [652 832 ; 653 832], Y = [6 862 741 ; 6 863 741] (D-012 marquée Remplacée). I-002 résolue sur définition géométrique/documentaire (précision absolue du géoréférencement non certifiée) ; I-003 ouverte ; Phase 0 ouverte ; Phase 1 non démarrée ; aucun téléchargement ni import Unreal Engine.

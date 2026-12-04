@@ -13,6 +13,8 @@ Les décisions sont ajoutées sans effacer l'historique. Une décision remplacé
 | D-007 | 2026-12-04 | Dépôt documentaire uniquement, sans projet moteur factice | Éviter toute fausse déclaration | Actif |
 | D-008 | 2026-12-04 | Le dépôt doit permettre une reprise par une autre IA sans dépendre de la conversation précédente ; la transmission est documentée et soumise aux mêmes règles de preuve que le reste du projet | Continuité, portabilité et indépendance vis-à-vis d'un assistant | Actif |
 | D-009 | 2026-12-04 | Chaque fin de palier doit inclure un bilan factuel, plusieurs scénarios possibles pour la suite et une recommandation argumentée ; le propriétaire conserve la décision finale | Orienter le développement sans automatiser les choix stratégiques | Actif |
+| D-010 | 2026-12-04 | Définition du snapshot de 1 km² centré sur la place de la République avec découpage en zones A, B et C | Cadrer l'emprise pilote et éviter la dérive de périmètre | Actif |
+| D-011 | 2026-12-04 | Définition du carré de 1 000 × 1 000 mètres centré sur le centre physique du bassin au niveau du sol, orienté selon le nord géographique | Fixer l'ancrage géométrique et l'orientation cardinale | Actif |
 | D-012 | 2026-12-04 | Emprise métrique officielle du snapshot pilote en RGF93 / Lambert-93 (EPSG:2154) : centre monument République (X=653335, Y=6863230), bornes X=[652835..653835], Y=[6862730..6863730] (carré de 1 000 m × 1 000 m) | Remplacée par D-013 (Option 2 / Variante B) | Remplacée |
 
 ## Décision D-013 (Active — Option 2 / Variante B)
@@ -40,6 +42,7 @@ Les décisions sont ajoutées sans effacer l'historique. Une décision remplacé
     8. Haut-Gauche : X = 653 331,70 m ; Y = 6 863 251,75 m (diagonale en haut a gauche entre gauche et haut.jpg)
 - **Précautions et réserves** : ≈ 0,063 m reflète la cohérence interne du cercle ajusté, non la précision absolue du géoréférencement ; bassin retenu comme repère physique ; précision absolue du géoréférencement non certifiée.
 
+- **Traçabilité et limites de la preuve BD ORTHO** : couche Photographies aériennes (BD ORTHO® RVB / IGNF_BD-ORTHO, IGN / Cartes.gouv.fr), mentionnée avec prise de vue locale 27/08/2024 et résolution native locale 20 cm ; capture locale cpaut.jpg non encore versionnée dans le dépôt (à archiver dans un dossier de preuves dédié, ex. Docs/WORLD/preuves/cpaut.jpg, si besoin d'une preuve autonome hors session ; la date du 27/08/2024 et la résolution native locale de 20 cm restent à distinguer d'une certification de précision absolue du géoréférencement). La résolution native et la cohérence interne du cercle (≈ 0,063 m) ne certifient pas la précision planimétrique absolue du géoréférencement.
+
 ## Format d'une nouvelle décision
 Identifiant, date, contexte, options, choix, conséquences, coûts, risques et critères de réexamen.
-- **Traçabilité BD ORTHO (27/08/2024, 20 cm)** : couche Photographies aériennes (BD ORTHO® RVB / IGNF_BD-ORTHO) interrogée sur Cartes.gouv.fr ; preuve locale cpaut.jpg citée lors de la vérification mais non encore versionnée dans le dépôt (à archiver si autonomie requise hors session).

@@ -7,7 +7,7 @@
 - [x] Vision, contraintes, architecture cible et gouvernance documentées.
 - [x] Procédure de transmission inter-IA ajoutée au dépôt.
 - [x] Méthode de bilan et d'orientation stratégique en fin de palier documentée.
-- [ ] Contrôle GitHub Actions du dépôt vérifié avec un résultat enregistré.
+- [x] Contrôle GitHub Actions du dépôt vérifié avec un résultat enregistré. (run #19 SUCCESS sur commit efdd8a9 — vérifie la présence/non-vacuité des fichiers requis et l'absence de marqueurs de conflit, sans valider la validité technique globale de HEXAGONE).
 - [ ] Version exacte d'Unreal Engine choisie.
 - [ ] Projet Unreal créé.
 - [ ] Prototype jouable de la zone pilote.
