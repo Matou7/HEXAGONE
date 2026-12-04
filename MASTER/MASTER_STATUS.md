@@ -6,6 +6,7 @@
 - [x] Dépôt documentaire initialisé sur la branche de travail.
 - [x] Vision, contraintes, architecture cible et gouvernance documentées.
 - [x] Procédure de transmission inter-IA ajoutée au dépôt.
+- [x] Méthode de bilan et d'orientation stratégique en fin de palier documentée.
 - [ ] Contrôle GitHub Actions du dépôt vérifié avec un résultat enregistré.
 - [ ] Version exacte d'Unreal Engine choisie.
 - [ ] Projet Unreal créé.
@@ -22,6 +23,7 @@ NON COMMENCÉ ; CONCEPTION ; EN COURS ; DÉVELOPPÉ ; COMPILÉ ; TESTÉ ; VALID�
 |---|---|---|
 | Vision | CONCEPTION | Périmètre approuvé |
 | Documentation et transfert inter-IA | DÉVELOPPÉ | Guide de reprise, point d'entrée et règles versionnés ; essai par une IA externe encore à réaliser |
+| Bilan stratégique des paliers | DÉVELOPPÉ | Procédure et modèle versionnés ; première application réelle en fin de palier à venir |
 | Projet moteur | NON COMMENCÉ | Projet créé et ouvrable sur version fixée |
 | Monde pilote | NON COMMENCÉ | Zone traversable, cohérente et mesurée |
 | Streaming | CONCEPTION | Transitions sans perte d'état |
@@ -31,6 +33,10 @@ NON COMMENCÉ ; CONCEPTION ; EN COURS ; DÉVELOPPÉ ; COMPILÉ ; TESTÉ ; VALID�
 | Tests | CONCEPTION | Plan exécutable |
 
 ## Validation documentaire
-La procédure de transmission est présente dans `MASTER/AI_START_HERE.md` et `MASTER/MASTER_HANDOFF.md`. Elle est écrite, mais n'a pas encore été éprouvée par une IA indépendante. Ne pas déclarer le transfert inter-IA testé ou validé avant un essai réel.
+La procédure de transmission est présente dans `MASTER/AI_START_HERE.md` et `MASTER/MASTER_HANDOFF.md`. Elle est écrite, mais n'a pas encore été éprouvée par une IA indépendante.
+
+Le bilan stratégique de fin de palier est défini dans `MASTER/MASTER_STAGE_REVIEW.md`. Il n'a pas encore été appliqué à un palier réel.
+
+Ne pas déclarer ces procédures testées ou validées avant un essai réel.
 
 Un statut COMPILÉ, TESTÉ ou VALIDÉ exige une preuve : date, commit, environnement, version, commande/procédure et résultat. Sans preuve, ne pas revendiquer ce statut.
