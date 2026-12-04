@@ -6,6 +6,17 @@ HEXAGONE est un projet original de jeu solo à la troisième personne, situé da
 
 > **État réel :** conception et documentation uniquement. Aucun projet Unreal Engine opérationnel, aucune mécanique jouable et aucun contenu de production ne sont déclarés comme existants.
 
+## Reprise par une autre IA
+
+Le projet est conçu pour être transmissible sans dépendre de la mémoire d'un assistant.
+
+**Toute IA entrante doit commencer par :**
+1. [Lire le point d'entrée inter-IA](MASTER/AI_START_HERE.md).
+2. Lire le [guide de reprise](MASTER/MASTER_HANDOFF.md).
+3. Vérifier branche, commit et état réel avant toute modification.
+
+Le dépôt contient les décisions et l'état versionnés. Il ne donne pas automatiquement accès aux fichiers locaux, logiciels installés, comptes ou conversations privées.
+
 ## Décisions de départ
 
 - Solo au lancement. Aucun réseau ni multijoueur avant validation complète du solo.
@@ -20,14 +31,14 @@ HEXAGONE est un projet original de jeu solo à la troisième personne, situé da
 
 ## Démarrage
 
-1. Lire `MASTER/MASTER_HANDOFF.md`.
+1. Lire `MASTER/AI_START_HERE.md` puis `MASTER/MASTER_HANDOFF.md`.
 2. Lire `MASTER/MASTER_CONTEXT.md` et `MASTER/MASTER_STATUS.md`.
 3. Consulter `MASTER/MASTER_DECISIONS.md` avant de remettre en cause une décision.
 4. Consulter l'architecture et les documents techniques pertinents avant toute proposition d'implémentation.
 
 ## Structure
 
-- `MASTER/` : références centrales et décisions du projet.
+- `MASTER/` : références centrales, décisions et transmission inter-IA.
 - `Docs/GAME_DESIGN/` : conception générale et expérience.
 - `Docs/TECHNICAL/` : architecture et choix techniques.
 - `Docs/GAMEPLAY/` : systèmes et interactions.
