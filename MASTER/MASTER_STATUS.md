@@ -7,7 +7,7 @@
 - [x] Vision, contraintes, architecture cible et gouvernance documentées.
 - [x] Procédure de transmission inter-IA ajoutée au dépôt.
 - [x] Méthode de bilan et d'orientation stratégique en fin de palier documentée.
-- [x] Contrôle GitHub Actions du dépôt vérifié avec un résultat enregistré. (Run #26 `SUCCESS` sur commit `4e8db7b`, après Run #25 `SUCCESS` sur commit `235ab5e` — contrôle strictement documentaire de présence/non-vacuité des fichiers requis et d'absence de marqueurs de conflit ; ne valide ni la géographie, ni la licence/précision des données, ni le fonctionnement du jeu).
+- [x] Contrôle GitHub Actions du dépôt vérifié avec un résultat enregistré. (Run #28 `SUCCESS` sur commit `44c2931` — contrôle strictement documentaire de présence/non-vacuité des fichiers requis et d'absence de marqueurs de conflit ; ne valide ni la géographie, ni la licence/précision des données, ni le fonctionnement du jeu).
 - [ ] Version exacte d'Unreal Engine choisie.
 - [ ] Projet Unreal créé.
 - [ ] Prototype jouable de la zone pilote.
@@ -43,5 +43,5 @@ Un statut COMPILÉ, TESTÉ ou VALIDÉ exige une preuve : date, commit, environne
 ## Statut I-002, I-003 et phases (référence D-013 active)
 
 - **I-002** : Résolu sur définition géométrique et documentaire (D-013 active : X = 653 332 m, Y = 6 863 241 m, EPSG:2154, bornes X = [652 832 ; 653 832], Y = [6 862 741 ; 6 863 741]), avec **précision absolue du géoréférencement non certifiée**. D-012 marquée Remplacée.
-- **I-003** : Ouverte (ordre officiel : BD ORTHO à finaliser, BD TOPO non vérifiée, LiDAR HD non vérifiée, OSM non vérifiée ; RGE ALTI traité comme source complémentaire éventuelle à examiner après ce cadre).
+- **I-003** : Ouverte (ordre officiel : `BD ORTHO` vérifiée avec réserves [preuve `Docs/WORLD/preuves/cpaut.png` archivée ; licence IGN/Cartes.gouv.fr et précision planimétrique absolue restent à vérifier formellement], `BD TOPO` non vérifiée, `LiDAR HD` non vérifiée, `OSM` non vérifiée ; `RGE ALTI` traité comme source complémentaire éventuelle après ce cadre).
 - **Phase 0** : Ouverte. **Phase 1** : Non démarrée. Aucun téléchargement, aucune modélisation, aucun import Unreal Engine.
