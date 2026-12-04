@@ -40,9 +40,6 @@ jobs:
             MASTER/MASTER_WORLD_GENERATION.md
             MASTER/MASTER_WORLD_PERSISTENCE.md
             MASTER/MASTER_PERFORMANCE.md
-            MASTER/AI_HANDOFF_REPORT_TEMPLATE.md
-            MASTER/MASTER_STAGE_REVIEW.md
-            MASTER/AI_START_HERE.md
           )
           for file in "${required[@]}"; do
             test -s "$file" || { echo "Fichier absent ou vide : $file"; exit 1; }

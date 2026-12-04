@@ -6,7 +6,8 @@ HEXAGONE est un projet original de jeu solo à la troisième personne, situé da
 
 > **État réel :** conception et documentation uniquement. Aucun projet Unreal Engine opérationnel, aucune mécanique jouable et aucun contenu de production ne sont déclarés comme existants.
 
-## Reprise par une autre IA (protocole obligatoire)
+## Reprise par une autre IA
+
 Le projet est conçu pour être transmissible sans dépendre de la mémoire d'un assistant.
 
 **Toute IA entrante doit commencer par :**
@@ -28,7 +29,8 @@ Le dépôt contient les décisions et l'état versionnés. Il ne donne pas autom
 - Géographie préparée et cohérente : pas de régénération aléatoire du quartier à chaque approche.
 - Données géographiques ouvertes possibles, sous réserve de leurs licences et obligations d'attribution.
 
-## Démarrage (présentation rapide)
+## Démarrage
+
 1. Lire `MASTER/AI_START_HERE.md` puis `MASTER/MASTER_HANDOFF.md`.
 2. Lire `MASTER/MASTER_CONTEXT.md` et `MASTER/MASTER_STATUS.md`.
 3. Consulter `MASTER/MASTER_DECISIONS.md` avant de remettre en cause une décision.
@@ -57,8 +59,3 @@ Toute modification substantielle doit être proposée dans une branche dédiée 
 ## Licence
 
 Aucune licence globale du projet n'est encore choisie. Ne pas supposer que le contenu est libre de réutilisation. Toute donnée ou ressource tierce doit conserver sa provenance et ses conditions d'utilisation.
-## État documentaire actualisé (référence D-013 active)
-
-- Point d'entrée IA : MASTER/AI_START_HERE.md et MASTER/MASTER_HANDOFF.md.
-- Référence active D-013 (Option 2 / Variante B ; D-012 marquée Remplacée) : centre X = 653 332 m, Y = 6 863 241 m (EPSG:2154), bornes X = [652 832 ; 653 832], Y = [6 862 741 ; 6 863 741], emprise 1 000 m x 1 000 m.
-- I-002 résolue sur définition géométrique et documentaire (précision absolue du géoréférencement non certifiée) ; I-003 ouverte ; Phase 0 ouverte ; Phase 1 non démarrée ; aucun téléchargement ni import Unreal Engine.

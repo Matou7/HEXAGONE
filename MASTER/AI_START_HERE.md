@@ -31,7 +31,7 @@ Tu reprends un projet de jeu vidéo original nommé **HEXAGONE**. Tu n'es pas su
 
 Le projet est au stade **CONCEPTION / documentation**. Aucun projet Unreal opérationnel, aucune scène jouable, aucune mécanique de jeu ni compilation ne sont attestés dans le dépôt à ce stade. Le statut doit être revérifié à partir du commit courant : ce résumé n'autorise pas à ignorer d'éventuelles évolutions ultérieures.
 
-La procédure de transmission inter-IA est documentée et a fait l'objet d'un essai indépendant sur les fichiers fournis (évaluation 8/10), avec des limites explicites (absence d'accès direct au dépôt Git, à l'environnement local et aux résultats d'exécution CI) ; elle reste à éprouver en situation réelle avec état Git/CI vérifié.
+La procédure de transmission inter-IA est documentée, mais son efficacité n'a pas encore été testée par une IA indépendante.
 
 ## Contraintes à ne pas violer
 
@@ -65,13 +65,3 @@ La procédure de transmission inter-IA est documentée et a fait l'objet d'un es
 ## Règle absolue
 
 Ne transforme jamais une intention en fait. Si tu ne peux pas vérifier une information, écris clairement **NON VÉRIFIÉ** et indique ce qu'il faudrait pour la vérifier.
-## Reprise I-002 / I-003 (référence D-013 active)
-
-1. Lire MASTER/AI_START_HERE.md.
-2. Charger MASTER/MASTER_DECISIONS.md, MASTER/MASTER_STATUS.md et MASTER/MASTER_ISSUES.md.
-3. Prendre D-013 active (X = 653 332 m, Y = 6 863 241 m, EPSG:2154, bornes X = [652 832 ; 653 832], Y = [6 862 741 ; 6 863 741]) comme référence géographique (D-012 marquée Remplacée).
-4. Reprendre I-003 sans rouvrir I-002 (précision absolue du géoréférencement non certifiée).
-5. Commencer par vérifier la disponibilité réelle des dalles LiDAR HD sur l'emprise officielle.
-6. Documenter les résultats, licences, couverture et métadonnées.
-7. Ne télécharger aucune donnée sans autorisation explicite.
-8. Ne pas démarrer la Phase 1.

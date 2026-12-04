@@ -94,9 +94,3 @@ Le dépôt transmet la vision, les décisions, les fichiers versionnés et les p
 Le propriétaire doit fournir ou autoriser séparément tout accès externe nécessaire. Ne jamais demander ni enregistrer de mot de passe ou secret dans le dépôt.
 
 **Règle finale :** une IA entrante doit d'abord comprendre et vérifier, ensuite seulement proposer ou modifier.
-## Directives de reprise et interdictions (référence D-013 active)
-
-- Lire MASTER/AI_START_HERE.md, puis charger décisions, statut et issues.
-- Utiliser D-013 active (X = 653 332 m, Y = 6 863 241 m, EPSG:2154, X = [652 832 ; 653 832], Y = [6 862 741 ; 6 863 741]) ; D-012 est marquée Remplacée.
-- Reprendre I-003 sans rouvrir I-002 (précision absolue du géoréférencement non certifiée) ; vérifier en premier la disponibilité réelle des dalles LiDAR HD sur l'emprise officielle et documenter résultats, licences, couverture et métadonnées.
-- **Interdictions** : aucun téléchargement sans autorisation explicite, aucun démarrage de la Phase 1, aucun import Unreal Engine.
