@@ -21,7 +21,7 @@ Ordre d'examen obligatoire : **BD ORTHO** -> **BD TOPO** -> **LiDAR HD** -> **OS
 
 | Source | Rôle prévu | Statut actuel | Critères à vérifier sur D-013 |
 |---|---|---|---|
-| BD ORTHO | Référence visuelle | À finaliser (identifiée, non validée) | Preuve cpaut.jpg absente du dépôt, date locale 27/08/2024 et résolution native locale 20 cm annoncées, précision absolue du géoréférencement non certifiée |
+| BD ORTHO | Référence visuelle | Vérifiée avec réserves (cpaut.png archivé ; précision absolue non certifiée) | Preuve Docs/WORLD/preuves/cpaut.png (SHA-256 7e4a73b7f01c2dd6146c50218a08bb1efd4327267956e974b34dce7c1ca6f251), couche Photographies aériennes (cartes.gouv.fr, 27-08-2024, 20 cm) ; licence IGN/Cartes.gouv.fr à vérifier ; précision absolue non certifiée |
 | BD TOPO | Structure urbaine (bâtiments, routes, infrastructures) | Non vérifiée | Licence, millésime/date, couverture EPSG:2154, précision, disponibilité réelle |
 | LiDAR HD | Relief, surfaces et hauteurs | Non vérifiée | Licence, date d'acquisition, couverture dalles 1 km², densité/classification, CRS EPSG:2154, disponibilité réelle |
 | OSM | Complément urbain et objets manquants | Non vérifiée | Licence ODbL / attribution, date d'extraction, couverture, précision relative, disponibilité réelle |

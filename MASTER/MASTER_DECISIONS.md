@@ -43,7 +43,7 @@ Les décisions sont ajoutées sans effacer l'historique. Une décision remplacé
 - **Précautions et réserves** : ≈ 0,063 m reflète la cohérence interne du cercle ajusté, non la précision absolue du géoréférencement ; bassin retenu comme repère physique ; précision absolue du géoréférencement non certifiée.
 
 
-- **Traçabilité et limites de la preuve BD ORTHO** : couche Photographies aériennes (BD ORTHO® RVB / IGNF_BD-ORTHO, IGN / Cartes.gouv.fr), prise de vue locale 27/08/2024 et résolution native locale 20 cm ; capture locale cpaut.jpg absente sur disque local à ce stade (NON VÉRIFIÉ / non archivée dans Docs/WORLD/preuves/). Voir Docs/WORLD/preuves/README_BD_ORTHO.md. La date, la résolution native locale et la cohérence interne du cercle (≈ 0,063 m) ne certifient pas la précision planimétrique absolue du géoréférencement.
+- **Traçabilité et limites de la preuve BD ORTHO** : vue `cartes.gouv.fr` (Explorer), couche `Photographies aériennes` (rattachée à `BD ORTHO® RVB` / `IGNF_BD-ORTHO`, IGN ; opacité 100 %), prise de vue `27-08-2024` (année `2024`) et résolution `20 cm` relevées sur `cpaut.png` ; archive locale `Docs/WORLD/preuves/cpaut.png` (SHA-256 : `7e4a73b7f01c2dd6146c50218a08bb1efd4327267956e974b34dce7c1ca6f251`). Voir `Docs/WORLD/preuves/README_BD_ORTHO.md`. La résolution (`20 cm`), la cohérence interne du cercle (≈ 0,063 m) et la date ne certifient pas la précision planimétrique absolue du géoréférencement.
 
 ## Format d'une nouvelle décision
 Identifiant, date, contexte, options, choix, conséquences, coûts, risques et critères de réexamen.
