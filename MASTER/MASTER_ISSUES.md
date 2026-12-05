@@ -2,7 +2,7 @@
 
 | ID | Sujet | Risque | Action | État |
 |---|---|---|---|---|
-| I-001 | Version Unreal | Évolution des outils/compatibilité | Évaluer les versions candidates selon 6 axes (compatibilité matérielle, RAM/VRAM sans transformer une reco 32 Go en obligation ni préjuger avant mesure, stabilité, coût 0 €, flux solo, portabilité Windows) et 3 niveaux d'arbitrage (éligibilité documentaire, adéquation théorique, validation pratique différée à l'ouverture de Phase 1) | Ouvert (aucune version sélectionnée ; Phase 1 verrouillée) |
+| I-001 | Version Unreal | Évolution des outils/compatibilité | Évaluer les versions candidates selon 6 axes (compatibilité matérielle, RAM/VRAM sans transformer une reco 32 Go en obligation ni préjuger avant mesure, stabilité, coût 0 €, flux solo, portabilité Windows) et 3 niveaux d'arbitrage (éligibilité documentaire, adéquation théorique, validation pratique différée à l'ouverture de Phase 1 ; protocole `P1-01` à `P1-07` dans `Tests/README.md`, non exécuté) | Ouvert (aucune version sélectionnée ; Phase 1 verrouillée) |
 | I-002 | Taille de zone | Dérive du périmètre | Polygone pilote de 1 km² fixé en RGF93 / Lambert-93 (EPSG:2154) autour du bassin circulaire du monument de la République (D-010, D-011, D-013 active ; D-012 remplacée) | Résolu sur définition géométrique et documentaire ; précision absolue du géoréférencement non certifiée |
 | I-003 | Données géographiques | Licence, qualité, précision | Inventorier sources et obligations | Ouvert |
 | I-004 | Densité urbaine | Coût CPU/GPU/mémoire | Prototyper une rue et mesurer | Ouvert |
@@ -10,7 +10,7 @@
 | I-006 | Streaming | Pop-in, frontières incohérentes, pics mémoire | Tester transitions et voisinage | Ouvert |
 | I-007 | Persistance | Perte ou duplication d'état | Définir identifiants et migrations | Ouvert |
 | I-008 | Sauvegarde | Corruption ou régression | Définir format versionné et tests | Ouvert |
-| I-009 | Performances | 8 Go VRAM et 16 Go RAM (1×16 Go @ 2133 MT/s) limitants ; portabilité sur d'autres PC Windows | Conserver config de référence sans achat/XMP, concevoir portable multi-PC Windows (chemins relatifs, scalabilité) et mesurer tôt | Ouvert (diagnostic matériel enregistré le 2026-12-05 ; seuils à valider sur scène grise Phase 1) |
+| I-009 | Performances | 8 Go VRAM et 16 Go RAM (1×16 Go @ 2133 MT/s) limitants ; portabilité sur d'autres PC Windows | Conserver config de référence sans achat/XMP, concevoir portable multi-PC Windows (chemins relatifs, scalabilité) et mesurer tôt (`Tests/README.md`, campagnes `P1-01` à `P1-07` non exécutées) | Ouvert (diagnostic matériel enregistré le 2026-12-05 ; seuils à valider sur scène grise Phase 1) |
 | I-010 | Coût de production | Volume d'actifs sous-estimé | Construire une tranche verticale | Ouvert |
 
 Aucun risque n'est clos sans preuve de résolution ou acceptation explicite.

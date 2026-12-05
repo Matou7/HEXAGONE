@@ -23,8 +23,8 @@ Aucun générateur n'est implémenté ici. PCG est une piste à prototyper, pas 
 
 - **Centre actif (D-013 — Option 2 / Variante B)** : X = 653 332 m ; Y = 6 863 241 m (EPSG:2154 ; D-012 marquée Remplacée).
 - **Bornes du carré (1 000 m x 1 000 m)** : X = [652 832 ; 653 832] ; Y = [6 862 741 ; 6 863 741].
-- **Source orthophotographique** : BD ORTHO® RVB (IGNF_BD-ORTHO), prise de vue locale 27/08/2024, résolution native locale 20 cm (cpaut.jpg). Précision absolue du géoréférencement non certifiée.
-- **Ordre d'audit I-003** : BD ORTHO (référence visuelle, identifiée mais non encore validée ; cpaut.jpg absent du dépôt, date locale 27/08/2024 et résolution native locale 20 cm annoncées, précision absolue du géoréférencement non certifiée) → BD TOPO (structure urbaine, non vérifiée) → LiDAR HD (relief/surfaces/hauteurs, non vérifiée) → OSM (complément urbain, non vérifiée) ; la géodésie reste un contrôle transversal (RGE ALTI en complément éventuel). Aucun téléchargement ni modification de données sans validation.
+- **Source orthophotographique** : BD ORTHO® RVB (IGNF_BD-ORTHO), prise de vue locale 27/08/2024, résolution native locale 20 cm (archive locale `Docs/WORLD/preuves/cpaut.png` ; `AUDIT_BD_ORTHO.md`). Précision absolue du géoréférencement non certifiée.
+- **Ordre d'audit I-003** : BD ORTHO (référence visuelle, vérifiée avec réserves ; `Docs/WORLD/preuves/cpaut.png` archivé, date locale 27/08/2024 et résolution native locale 20 cm relevées, précision absolue du géoréférencement non certifiée) → BD TOPO (disponibilité locale sur `D-013` et réserves dans `AUDIT_BD_TOPO.md`) → LiDAR HD (vérifiée avec réserves sur `D-013` dans `AUDIT_LIDAR_HD.md` ; dalle/campagne/disponibilité locale et précision absolue à confirmer) → OSM (disponibilité locale et réserves dans `AUDIT_OSM.md`) ; la géodésie reste un contrôle transversal (vérifiée avec réserves dans `AUDIT_GEODESIE.md` ; `RGE ALTI` en complément éventuel ; synthèse `Docs/WORLD/preuves/SYNTHESE_I003_D013.md`). Aucun téléchargement ni modification de données sans validation.
 
 ## Critères d'observation pour I-004, I-005 et I-006 (sans chiffres fictifs avant mesure)
 
