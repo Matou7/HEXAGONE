@@ -1,13 +1,13 @@
 # MASTER_STATUS — État officiel
 
-**Mise à jour :** 2026-12-04 — **État global : CONCEPTION**
+$12026-12-05 — **État global : CONCEPTION**
 
 ## Réalité actuelle
 - [x] Dépôt documentaire initialisé sur la branche de travail.
 - [x] Vision, contraintes, architecture cible et gouvernance documentées.
 - [x] Procédure de transmission inter-IA ajoutée au dépôt.
 - [x] Méthode de bilan et d'orientation stratégique en fin de palier documentée.
-- [x] Contrôle GitHub Actions du dépôt vérifié avec un résultat enregistré. (Run #30 / run `47391240898` `SUCCESS` sur commit `a814d5c`, URL : `https://github.com/Matou7/HEXAGONE/actions/runs/47391240898` — contrôle strictement documentaire de présence/non-vacuité des fichiers requis et d'absence de marqueurs de conflit ; ne valide ni la géographie, ni la licence/précision des données, ni le fonctionnement du jeu).
+- [x] Contrôle GitHub Actions du dépôt vérifié avec un résultat enregistré. (Run #46 - SUCCESS (commit a6f88bcc) / run `47391240898` `SUCCESS` sur commit `a814d5c`, URL : `https://github.com/Matou7/HEXAGONE/actions/runs/47391240898` — contrôle strictement documentaire de présence/non-vacuité des fichiers requis et d'absence de marqueurs de conflit ; ne valide ni la géographie, ni la licence/précision des données, ni le fonctionnement du jeu).
 - [ ] Version exacte d'Unreal Engine choisie.
 - [ ] Projet Unreal créé.
 - [ ] Prototype jouable de la zone pilote.

@@ -2,7 +2,7 @@
 
 - **Emprise active (D-013) :** centre `X = 653 332 m`, `Y = 6 863 241 m`, `EPSG:2154`, bornes `X = [652 832 ; 653 832]`, `Y = [6 862 741 ; 6 863 741]`, `1 000 m × 1 000 m`.
 - **Rôle prévu dans le socle :** altimétrie fine, nuage de points 3D classifié, MNT / MNS et calibrage des hauteurs urbaines avant tout téléchargement ou modélisation.
-- **Statut de qualification :** Vérifiée avec réserves (spécifications nationales, CRS et Licence Ouverte Etalab v2.0 documentés ; campagne/date de vol locale Paris 75, disponibilité locale sur `D-013` et précision absolue locale non certifiés).
+- **Statut de qualification :** Vérifiée avec réserves (spécifications nationales, CRS et Licence Ouverte Etalab v2.0 documentés ; visibilité locale du produit `Relief du sursol HD (MNS LiDAR HD)` consignée en Section 4, mais campagne/dalle/millésime/nuage de points/densité et précision absolue locale non certifiés).
 
 ## 1. Identification officielle et métadonnées
 - **Producteur :** Institut national de l'information géographique et forestière (IGN).
