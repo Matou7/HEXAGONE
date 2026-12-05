@@ -47,7 +47,8 @@ Un statut COMPILÉ, TESTÉ ou VALIDÉ exige une preuve : date, commit, environne
 - **Phase 0** : Ouverte. **Phase 1** : Non démarrée. Aucun téléchargement, aucune modélisation, aucun import Unreal Engine.
 
 ## Synchronisation audit & CI (2026-12-05)
-- **Branche active :** `docs/socle-fondateur` (`main` non modifiée ; `87` commits d'avance / `0` de retard sur `main`).
-- **Dernier commit pousse et audite :** `da2bf13` (`Run #63` ? `SUCCESS`).
+- **Branche active :** `docs/socle-fondateur` (`main` non modifiée ; `88` commits d'avance / `0` de retard sur `main`).
+- **Dernier commit :** `edbce70` (docs(status): align MASTER_STATUS CI reference with Run #63 on da2bf13, parent `da2bf13`).
+- **Dernier contrôle CI observé :** `Run #64` — `SUCCESS` (contrôle documentaire observé sur `docs/socle-fondateur` suite au push de `edbce70`, sans valoir validation scientifique des données géographiques).
 - **Emprise active :** `D-013` (`X = [652 832 ; 653 832]`, `Y = [6 862 741 ; 6 863 741]`, `EPSG:2154`, `1 000 m x 1 000 m`).
 - **Etat des etapes :** `I-002` résolue avec réserve de précision absolue ; `I-003` **ouverte** ; `Phase 0` **ouverte** ; `Phase 1` **verrouillée / non démarrée** ; aucun téléchargement massif ni import Unreal Engine 5.
