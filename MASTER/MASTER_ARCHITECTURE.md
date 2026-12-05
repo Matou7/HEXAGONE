@@ -21,4 +21,4 @@ World Partition, HLOD et PCG sont des candidats, pas des solutions validées. Le
 Sources géographiques/ressources → contrôle de provenance → import/validation → monde préparé → chargement spatial → simulation → événements persistants → sauvegarde.
 
 ## Décisions ouvertes
-Version Unreal, navigation/circulation, densité des PNJ, formats géographiques, stratégie de sauvegarde et budgets de performance. Aucun fichier Unreal factice n'est créé dans ce dépôt.
+Version Unreal (`I-001`, évaluée selon 6 critères — compatibilité matérielle, RAM/VRAM, stabilité, coût `0 €`, flux solo `C++` / `Blueprints`, portabilité Windows — et 3 niveaux d'arbitrage, sans version sélectionnée à ce stade), navigation/circulation, densité des PNJ, formats géographiques, stratégie de sauvegarde et budgets de performance. Aucun fichier Unreal factice n'est créé dans ce dépôt et `Phase 1` reste verrouillée.

@@ -2,7 +2,7 @@
 
 | ID | Sujet | Risque | Action | État |
 |---|---|---|---|---|
-| I-001 | Version Unreal | Évolution des outils/compatibilité | Comparer versions et tester sur machine cible | Ouvert |
+| I-001 | Version Unreal | Évolution des outils/compatibilité | Évaluer les versions candidates selon 6 axes (compatibilité matérielle, RAM/VRAM sans transformer une reco 32 Go en obligation ni préjuger avant mesure, stabilité, coût 0 €, flux solo, portabilité Windows) et 3 niveaux d'arbitrage (éligibilité documentaire, adéquation théorique, validation pratique différée à l'ouverture de Phase 1) | Ouvert (aucune version sélectionnée ; Phase 1 verrouillée) |
 | I-002 | Taille de zone | Dérive du périmètre | Polygone pilote de 1 km² fixé en RGF93 / Lambert-93 (EPSG:2154) autour du bassin circulaire du monument de la République (D-010, D-011, D-013 active ; D-012 remplacée) | Résolu sur définition géométrique et documentaire ; précision absolue du géoréférencement non certifiée |
 | I-003 | Données géographiques | Licence, qualité, précision | Inventorier sources et obligations | Ouvert |
 | I-004 | Densité urbaine | Coût CPU/GPU/mémoire | Prototyper une rue et mesurer | Ouvert |
