@@ -22,8 +22,8 @@ Ordre d'examen obligatoire : **BD ORTHO** -> **BD TOPO** -> **LiDAR HD** -> **OS
 | Source | Rôle prévu | Statut actuel | Critères à vérifier sur D-013 |
 |---|---|---|---|
 | BD ORTHO | Référence visuelle | Vérifiée avec réserves (cpaut.png archivé ; précision absolue non certifiée) | Preuve Docs/WORLD/preuves/cpaut.png et audit Docs/WORLD/preuves/AUDIT_BD_ORTHO.md (IGNF_BD-ORTHO / ORTHOIMAGERY.ORTHOPHOTOS, 27-08-2024, 20 cm, EPSG:2154, Licence Ouverte Etalab 2.0) ; précision absolue locale non certifiée |
-| BD TOPO | Structure urbaine (bâtiments, routes, infrastructures) | Non vérifiée | Licence, millésime/date, couverture EPSG:2154, précision, disponibilité réelle |
-| LiDAR HD | Relief, surfaces et hauteurs | Non vérifiée | Licence, date d'acquisition, couverture dalles 1 km², densité/classification, CRS EPSG:2154, disponibilité réelle |
-| OSM | Complément urbain et objets manquants | Non vérifiée | Licence ODbL / attribution, date d'extraction, couverture, précision relative, disponibilité réelle |
+| BD TOPO | Structure urbaine (bâtiments, routes, infrastructures) | Vérifiée avec réserves (dispo locale D-013) | Audit Docs/WORLD/preuves/AUDIT_BD_TOPO.md (Etalab 2.0, `BATIMENT0000000245187724`, `TRONROUT0000000338279029`) ; qualité en observation préliminaire, millésime global non affiché, précision absolue non certifiée |
+| LiDAR HD | Relief, surfaces et hauteurs | Vérifiée avec réserves (dispo visuelle D-013) | Audit Docs/WORLD/preuves/AUDIT_LIDAR_HD.md (Etalab 2.0, `Relief du sursol HD (MNS LiDAR HD)` visible) ; campagne/dalle/millésime non affichés, qualité en observation préliminaire, précision absolue non certifiée |
+| OSM | Complément urbain et objets manquants | Vérifiée avec réserves (dispo locale D-013) | Audit Docs/WORLD/preuves/AUDIT_OSM.md (ODbL 1.0, `Route secondaire Rue du Temple`, `#313420225`) ; tags détaillés non ouverts ici, qualité en observation préliminaire, précision absolue non certifiée |
 
 - **Source complémentaire éventuelle (RGE ALTI)** : à examiner uniquement comme complément altimétrique après le cycle principal BD ORTHO → BD TOPO → LiDAR HD → OSM ; la géodésie sert de contrôle transversal de l'ancrage et des référentiels.
