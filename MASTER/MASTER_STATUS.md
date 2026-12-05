@@ -48,7 +48,7 @@ Un statut COMPILÉ, TESTÉ ou VALIDÉ exige une preuve : date, commit, environne
 
 ## Synchronisation audit & CI (2026-12-05)
 - **Branche active :** `docs/socle-fondateur` (`main` non modifiée ; `101` commits d'avance / `0` de retard sur `origin/main` au commit `1e1873f`).
-- **Photographie synchronisée au commit `1e1873f` :** `1e1873f` (`docs(geo): consolidate I-003 synthesis, geodesy wording and MASTER sync (I-003)`, `101` commits d'avance sur `origin/main` ? `5f2c0dd`).
+- **Photographie synchronisée au commit `1e1873f` :** `1e1873f` (`docs(geo): consolidate I-003 synthesis, geodesy wording and MASTER sync (I-003)`, `101` commits d'avance sur `origin/main` — référence `5f2c0dd`).
 - **Dernier commit de clôture de palier audité :** `3216e32` (clôture formelle de `Phase 0` avec réserves, contrôlée par `Run #66` — `SUCCESS`).
 - **Dernier contrôle CI observé :** `Run #77` — `SUCCESS` (commit contrôlé : `1e1873f` ; historique précédent conservé : `Run #76` sur `36758c2`, `Run #75` sur `ef790dc`, `Run #74` sur `00593bc`, `Run #73` sur `f78906a` et `Run #69` sur `db94bbf` ; ne vaut pas validation scientifique des données géographiques ni faisabilité moteur).
 - **Emprise active :** `D-013` (`X = [652 832 ; 653 832]`, `Y = [6 862 741 ; 6 863 741]`, `EPSG:2154`, `1 000 m × 1 000 m`) ; `D-012` marquée `Remplacée` ; `D-010` et `D-011` conservées.
