@@ -33,3 +33,25 @@ Les critères suivants servent uniquement de cadre d'observation pour les future
 - **Densité urbaine (I-004) :** observer la densité des bâtiments, la complexité géométrique, la précision/coût des collisions, la répétition maîtrisée des éléments modulaires ou secondaires, et le coût de génération/préparation sur `D-013` (`1 000 m × 1 000 m`, `EPSG:2154`), en distinguant géométrie réelle, adaptée et invention fictionnelle.
 - **PNJ / Civils et circulation (I-005) :** observer la distinction entre entités proches et éloignées, les niveaux de simulation adaptés à la distance/visibilité, la fréquence de mise à jour des comportements et la cohérence de la circulation/navigation sans inventer de seuils arbitraires avant mesure.
 - **Streaming spatial (I-006) :** observer le chargement et le déchargement des cellules, l'anticipation par préchargement, la continuité lors des transitions entre cellules et le comportement de secours en cas de retard de chargement ou de demi-tour rapide.
+
+## Sobriété de production solo à 0 € (I-010 — Cadrage ouvert)
+
+Cette section formalise une stratégie de cadrage pour limiter la charge de production en développement solo à budget initial `0 €` (`Phase 1` verrouillée / non démarrée ; aucun achat matériel ou logiciel imposé ; aucun téléchargement massif ; aucun projet ni import Unreal Engine 5). Elle constitue une règle de discipline de conception, **pas** une preuve de faisabilité technique, de capacité de production ni de performance matérielle.
+
+### Hiérarchie par zones sur D-013 (`1 000 m × 1 000 m`, `EPSG:2154`)
+- **Zone A :** repères emblématiques créés manuellement avec soin (bassin/monument de la place de la République et points d'ancrage majeurs), complétés par un kit modulaire réutilisable.
+- **Zone B :** tissu urbain courant construit prioritairement par assemblage modulaire et réutilisation d'éléments existants, en évitant la multiplication d'actifs uniques.
+- **Zone C :** volumes simplifiés et silhouettes d'arrière-plan pour structurer l'horizon et les limites de l'emprise `D-013` sans surinvestir en détail proche.
+
+### Quatre familles d'actifs / ressources de production
+1. **Données ouvertes exploitées sous conditions de licence :** référentiels et données géographiques/urbaines examinés selon leur licence propre (`Licence Ouverte Etalab 2.0` pour les sources IGN concernées, `ODbL 1.0` pour OpenStreetMap / sources sous ODbL, sans appliquer une licence unique à toutes les sources et en respectant leurs obligations d'attribution et de partage éventuelles).
+2. **Actifs modulaires :** pièces, façades, gabarits ou composants réutilisables et combinables pour limiter le temps de création et la diversité des ressources chargées.
+3. **Actifs héroïques manuels :** éléments emblématiques ou scènes clés nécessitant une création manuelle dédiée, réservés aux zones prioritaires.
+4. **Éléments différés ou simplifiés :** détails secondaires, variantes lointaines ou systèmes non essentiels au socle maintenus simples ou reportés tant qu'une tranche verticale ne les justifie pas.
+
+### Trois goulets d'étranglement à surveiller en solo
+- **Charge humaine :** temps de modélisation, d'assemblage, de réglage et de vérification assumé par une seule personne ; tout périmètre excessif ou tout actif sur-mesure hors nécessité ralentit l'avancement.
+- **Contraintes matérielles :** limites du poste de référence (`i5-12400F`, `16 Go` DDR4 à `2133 MT/s`, `RTX 3060 Ti 8 Go`, Windows 11 Pro) et des configurations Windows modestes ; aucun seuil de performance ni garantie de tenue matérielle n'est posé avant mesure réelle.
+- **Licences et dépendances logicielles :** compatibilité des licences (dont la séparation stricte `Licence Ouverte Etalab 2.0` vs `ODbL 1.0`), obligations d'attribution ou de partage, et refus de toute dépendance payante obligatoire pour le mode solo.
+
+`I-010` reste **ouverte** tant qu'aucune tranche verticale (`Phase 2`) n'a permis d'éprouver réellement la charge de production et ses limites.
