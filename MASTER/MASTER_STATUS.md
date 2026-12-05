@@ -47,8 +47,9 @@ Un statut COMPILÉ, TESTÉ ou VALIDÉ exige une preuve : date, commit, environne
 - **Phase 0** : Clôturée avec réserves. **Phase 1** : Non démarrée. Aucun téléchargement, aucune modélisation, aucun import Unreal Engine.
 
 ## Synchronisation audit & CI (2026-12-05)
-- **Branche active :** `docs/socle-fondateur` (`main` non modifiée ; `90` commits d'avance / `0` de retard sur `origin/main` au commit `3216e32`).
-- **Dernier commit de clôture audité :** `3216e32` (`docs(phase0): close Phase 0 with reservations and archive formal review`, parent `f17b743`).
-- **Dernier contrôle CI observé :** `Run #66` — `SUCCESS` (contrôle documentaire sur `3216e32` ; historique précédent : `Run #63` sur `da2bf13` et `Run #64` sur `edbce70` ; ne vaut pas validation scientifique des données géographiques).
+- **Branche active :** `docs/socle-fondateur` (`main` non modifiée ; `91` commits d'avance / `0` de retard sur `origin/main` au commit `b19c8e6`).
+- **HEAD distant actuel :** `b19c8e6` (`docs(phase0): fix post-closure sync, accents, main SHA proof and I-001..I-010 details`, parent `3216e32`).
+- **Dernier commit de clôture audité :** `3216e32` (clôture formelle de `Phase 0` avec réserves, contrôl?e par `Run #66` — `SUCCESS`).
+- **Dernier contrôle CI observé :** `Run #67` — `SUCCESS` (commit contrôlé : `b19c8e6` ; historique précédent conservé : `Run #63` sur `da2bf13`, `Run #64` sur `edbce70` et `Run #66` sur `3216e32` ; ne vaut pas validation scientifique des données géographiques ni faisabilité moteur).
 - **Emprise active :** `D-013` (`X = [652 832 ; 653 832]`, `Y = [6 862 741 ; 6 863 741]`, `EPSG:2154`, `1 000 m × 1 000 m`).
 - **État des étapes et bilan :** `Phase 0` **clôturée avec réserves** (bilan archivé dans `Docs/WORLD/bilans/BILAN_PHASE_0.md` ; critères de sortie enrichis dans `MASTER/MASTER_ROADMAP.md`) ; `I-002` résolue avec réserve de précision absolue ; `I-003` **ouverte** ; `Phase 1` **verrouillée / non démarrée** ; aucun téléchargement massif ni import Unreal Engine 5.
