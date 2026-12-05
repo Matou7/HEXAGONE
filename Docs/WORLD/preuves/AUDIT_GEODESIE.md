@@ -18,8 +18,8 @@
 
 ## 3. Relevé des repères IGN consultés autour de D-013
 - **Emprise de recherche :** `X = [652 832 ; 653 832]`, `Y = [6 862 741 ; 6 863 741]` (`EPSG:2154` / `IGN69`) et abords immédiats de la Place de la République (Paris 75011).
-- **Constat d'accès (`2026-12-05`) :** consultation non intrusive sur `cartes.gouv.fr` avec les couches géodésiques sélectionnées ; le retour sur `Géodésie (réseau de détail)` a produit un flux brut de métriques JVM/JMX/Catalina/GeoServer (`jvm_memory_bytes_used`, `Catalina_DataSource_...`) sans fiche de repère exploitable ; aucun repère local autour de `D-013` n'a pu être relevé ni validé à ce stade (`Phase 0`, sans téléchargement massif ni import Unreal Engine 5).
+- **Constat d'accès (`2026-12-05`) :** consultation non intrusive sur `cartes.gouv.fr` ; `Géodésie (réseau de détail)` a produit un flux brut de métriques JVM/JMX/Catalina/GeoServer sans fiche de repère exploitable, et `Géodésie (réseau de base)` a été observée dépliée sur une vue monde (`basegéo.jpg`) sans repère local identifié sur `D-013` ; aucun repère local n'a pu être relevé ni validé à ce stade (`Phase 0`, sans téléchargement massif ni import Unreal Engine 5).
 
 | Identifiant / Matricule | Type (Planimétrie XY / Nivellement Z) | Coordonnées & CRS (`EPSG:2154` / `IGN69`) | Précision officielle | État fiche & visibilité `cpaut.png` | Exploitabilité et limites |
 |---|---|---|---|---|---|
-| *Aucun repère relevé* | Non déterminé | Non déterminé | Non déterminé | Retour anomalie JVM/GeoServer le `2026-12-05` sur `Géodésie (réseau de détail)` ; non vérifié sur `cpaut.png` | Non exploitable à ce stade ; aucun repère inventé ; aucune certification de précision absolue locale sur `D-013` |
+| *Aucun repère relevé* | Non déterminé | Non déterminé | Non déterminé | Retour anomalie JVM/GeoServer sur `Géodésie (réseau de détail)` et vue monde `basegéo.jpg` sur `Géodésie (réseau de base)` le `2026-12-05` ; non vérifié sur `cpaut.png` | Non exploitable à ce stade ; aucun repère inventé ; aucune certification de précision absolue locale sur `D-013` |
