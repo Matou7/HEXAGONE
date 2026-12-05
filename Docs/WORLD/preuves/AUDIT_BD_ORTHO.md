@@ -16,7 +16,7 @@
 - **Licence applicable :** **Licence Ouverte / Open Licence version 2.0 (Etalab)** (applicable au jeu de données `IGNF_BD-ORTHO` / `BD ORTHO®` sur `cartes.gouv.fr` et `data.gouv.fr`).
 - **Mention d'attribution requise :** citer explicitement le producteur et la date/millésime de la donnée, ex. : `Source : IGN — BD ORTHO® (prise de vue 27-08-2024), Licence Ouverte Etalab 2.0`.
 - **Droits d'usage :** reproduction, adaptation, extraction et intégration autorisées (y compris pour un projet logiciel/jeu), sous réserve de mention de paternité et sans dénaturation de la source ou de la date.
-- **Restrictions / points de vigilance :** aucune redevance ni serveur payant requis (conforme `D-006`) ; cadre projet actuel : `Phase 0` ouverte, `Phase 1` non démarrée, aucun téléchargement ni import Unreal Engine 5 à ce stade.
+- **Restrictions / points de vigilance :** aucune redevance ni serveur payant requis (conforme `D-006`) ; cadre projet actuel : `Phase 0` clôturée avec réserves (`I-003` ouverte), `Phase 1` verrouillée / non démarrée, aucun téléchargement massif ni import Unreal Engine 5 à ce stade.
 
 ## 3. Qualification de la précision
 - **Résolution pixel relevée :** `20 cm` (taille nominale du pixel au sol ; distincte de la précision géométrique).

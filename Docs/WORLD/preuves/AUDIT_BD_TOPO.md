@@ -14,7 +14,7 @@
 ## 2. Licence et conditions d'utilisation
 - **Licence applicable :** **Licence Ouverte / Open Licence version 2.0 (Etalab)** (applicable au jeu de données `IGNF_BD-TOPO` / `BD TOPO®`).
 - **Mention d'attribution requise :** citer explicitement le producteur et l'édition/millésime, ex. : `Source : IGN — BD TOPO® (édition AAAA-MM), Licence Ouverte Etalab 2.0`.
-- **Droits d'usage et garde-fous projet :** reproduction, extraction et intégration autorisées sans redevance ni serveur payant requis (conforme `D-006`) ; cadre actuel : `Phase 0` ouverte, `Phase 1` non démarrée, aucun téléchargement ni import Unreal Engine 5.
+- **Droits d'usage et garde-fous projet :** reproduction, extraction et intégration autorisées sans redevance ni serveur payant requis (conforme `D-006`) ; cadre actuel : `Phase 0` clôturée avec réserves (`I-003` ouverte), `Phase 1` verrouillée / non démarrée, aucun téléchargement massif ni import Unreal Engine 5.
 
 ## 3. Contenu urbain attendu et qualification de la précision
 - **Thèmes / classes d'objets visés :** thème *Bâti* (`BATIMENT` : emprises au sol, `HAUTEUR`, `ALTITUDE_MIN_SOL`, `ALTITUDE_MIN_TOIT`, `NATURE`), thème *Transport* (`TRONCON_DE_ROUTE`, `EQUIPEMENT_DE_TRANSPORT`), thème *Zones d'activité ou d'intérêt* (`ZONE_D_ACTIVITE_OU_D_INTERET`) autour de la Place de la République.
@@ -23,7 +23,7 @@
 
 ## 4. Vérification locale sur D-013 (disponibilité, attributs et calage relatif)
 - **Emprise contrôlée :** `X = [652 832 ; 653 832]`, `Y = [6 862 741 ; 6 863 741]` (`EPSG:2154`, centre `X = 653 332 m`, `Y = 6 863 241 m`, Place de la République / Paris 75011 et abords `75103`).
-- **Mode de consultation :** consultation ponctuelle des couches `BD TOPO® Bâtiment` et `BD TOPO® Réseau routier` sur `cartes.gouv.fr/explor` au-dessus des photographies aériennes (`Phase 0`, sans téléchargement massif ni import Unreal Engine 5).
+- **Mode de consultation :** consultation ponctuelle des couches `BD TOPO® Bâtiment` et `BD TOPO® Réseau routier` sur `cartes.gouv.fr/explor` au-dessus des photographies aériennes (audit engagé en `Phase 0` et poursuivi sous `I-003` ouverte, `Phase 1` verrouillée / non démarrée, sans téléchargement massif ni import Unreal Engine 5).
 - **Millésime / date relevée localement :** pas de millésime global unique affiché dans le panneau couche ; dates d'objets relevées telles quelles (date_modification: Feb 28, 2019 sur le bâtiment ; date_modification: Dec 14, 2024 sur le tronçon de route).
 - **Alignement visuel relatif avec `BD ORTHO` (27-08-2024, 20 cm) :** correspondance visuelle générale avec le tissu bâti et la voirie autour de la Place de la République (mesure un écart relatif inter-couches, sans certifier la précision absolue).
 
