@@ -1,4 +1,4 @@
-# Synthèse transversale I-003 ? Socle géographique D-013 (2026-12-05)
+# Synthèse transversale I-003 — Socle géographique D-013 (2026-12-05)
 
 - **Emprise de référence :** `D-013` (`X = [652 832 ; 653 832]`, `Y = [6 862 741 ; 6 863 741]`, centre `X = 653 332 m`, `Y = 6 863 241 m`, `EPSG:2154`, `1 000 m × 1 000 m`, Place de la République / Paris 75011) ; `D-012` marquée `Remplacée` ; `D-010` et `D-011` conservées.
 - **Statut des phases et issues :** `Phase 0` **clôturée avec réserves** ; `I-003` **ouverte** ; `I-009` **ouverte** ; `Phase 1` **verrouillée / non démarrée** ; branche `main` intacte ; zéro téléchargement massif, zéro extraction Overpass/PBF, zéro achat et zéro import Unreal Engine 5.
