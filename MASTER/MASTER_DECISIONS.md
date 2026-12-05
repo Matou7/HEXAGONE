@@ -16,6 +16,7 @@ Les décisions sont ajoutées sans effacer l'historique. Une décision remplacé
 | D-010 | 2026-12-04 | Définition du snapshot de 1 km² centré sur la place de la République avec découpage en zones A, B et C | Cadrer l'emprise pilote et éviter la dérive de périmètre | Actif |
 | D-011 | 2026-12-04 | Définition du carré de 1 000 × 1 000 mètres centré sur le centre physique du bassin au niveau du sol, orienté selon le nord géographique | Fixer l'ancrage géométrique et l'orientation cardinale | Actif |
 | D-012 | 2026-12-04 | Emprise métrique officielle du snapshot pilote en RGF93 / Lambert-93 (EPSG:2154) : centre monument République (X=653335, Y=6863230), bornes X=[652835..653835], Y=[6862730..6863730] (carré de 1 000 m × 1 000 m) | Remplacée par D-013 (Option 2 / Variante B) | Remplacée |
+| D-013 | 2026-12-04 | Carré pilote actif (Option 2 / Variante B) en EPSG:2154 : centre X=653 332 m, Y=6 863 241 m, bornes X=[652 832 ; 653 832], Y=[6 862 741 ; 6 863 741], emprise 1 000 m × 1 000 m (précision absolue non certifiée) | Remplace D-012 et fixe la référence active | Actif |
 
 ## Décision D-013 (Active — Option 2 / Variante B)
 
@@ -47,4 +48,3 @@ Les décisions sont ajoutées sans effacer l'historique. Une décision remplacé
 
 ## Format d'une nouvelle décision
 Identifiant, date, contexte, options, choix, conséquences, coûts, risques et critères de réexamen.
-

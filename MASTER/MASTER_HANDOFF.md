@@ -95,7 +95,7 @@ Le propriétaire doit fournir ou autoriser séparément tout accès externe néc
 
 ## Directives de reprise et interdictions (référence D-013 active)
 
-- **Photographie de reprise de référence :** branche `docs/socle-fondateur` au commit `7af2d79` (`Run #88` — `SUCCESS`, `112` commits d'avance / `0` de retard sur `origin/main` à `5f2c0dd`) ; `Phase 0` clôturée avec réserves (`3216e32` / `Run #66`), `Phase 1` verrouillée / non démarrée ; protocole préparatoire `P1-01` à `P1-07` consigné dans `Tests/README.md` (non exécuté).
+- **Photographie de reprise de référence :** branche `docs/socle-fondateur` au commit `7859432` (`Run #90` — `SUCCESS`, `114` commits d'avance / `0` de retard sur `origin/main` à `5f2c0dd`) ; `Phase 0` clôturée avec réserves (`3216e32` / `Run #66`), `Phase 1` verrouillée / non démarrée ; protocole préparatoire `P1-01` à `P1-07` consigné dans `Tests/README.md` (non exécuté).
 - **Emprise active :** utiliser `D-013` active (`X = 653 332 m`, `Y = 6 863 241 m`, `EPSG:2154`, bornes `X = [652 832 ; 653 832]`, `Y = [6 862 741 ; 6 863 741]`, emprise `1 000 m × 1 000 m`) ; `D-012` est marquée `Remplacée` (`D-005` reste `À confirmer`) ; `D-010` et `D-011` sont conservées dans l'historique des décisions.
 - **État global des issues (`I-001` à `I-010`) :**
   - `I-002` : résolue sur définition géométrique et documentaire (précision absolue du géoréférencement non certifiée).
