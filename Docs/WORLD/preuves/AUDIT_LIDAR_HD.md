@@ -22,11 +22,12 @@
 
 ## 4. Vérification locale sur D-013 (campagne, dalle et métadonnées)
 - **Emprise contrôlée :** `X = [652 832 ; 653 832]`, `Y = [6 862 741 ; 6 863 741]` (`EPSG:2154` / `IGN69`, centre `X = 653 332 m`, `Y = 6 863 241 m`, Place de la République / Paris 75011).
-- **Mode de consultation :** consultation non intrusive des tableaux d'assemblage / couches `LiDAR HD` sur `cartes.gouv.fr` / `geoservices.ign.fr` (`Phase 0`, sans téléchargement de dalles LAZ/COPC ni import Unreal Engine 5).
+- **Mode de consultation :** consultation visuelle non intrusive sur `cartes.gouv.fr/explor` avec la couche `Relief du sursol HD (MNS LiDAR HD)` active au-dessus de `Relief du terrain HD (MNT LiDAR HD)`, `BD TOPO` et `Photographies aériennes` (`Phase 0`, sans téléchargement de dalles LAZ/COPC ni import Unreal Engine 5).
 
 | Élément contrôlé sur D-013 | Valeur relevée telle quelle | Source / Vue consultée | Limites constatées |
 |---|---|---|---|
-| Campagne / bloc `LiDAR HD` Paris 75 | À relever | À relever | Disponibilité locale non encore confirmée sur `D-013` |
-| Dalle(s) couvrant `D-013` (`1 000 m × 1 000 m`) | À relever | À relever | Identifiant de dalle et chevauchement de dalles `1 km × 1 km` à vérifier |
-| Millésime d'acquisition / publication | À relever | À relever | Date exacte non confirmée tant que la dalle/campagne n'est pas relevée |
-| CRS horizontal / vertical & métadonnées | À relever | À relever | Densité réelle locale et précision absolue non certifiées |
+| Campagne / bloc `LiDAR HD` Paris 75 | Non affiché dans la vue couche | `cartes.gouv.fr/explor` (catalogue / pile des couches) | Nom de campagne/bloc IGN non confirmé sur cette vue |
+| Dalle(s) couvrant `D-013` (`1 000 m × 1 000 m`) | Rendu `MNS LiDAR HD` visible sur Place de la République / `D-013` | `cartes.gouv.fr/explor` (rendu cartographique) | Couverture visuelle confirmée ; identifiant de dalle `1 km × 1 km` non affiché ici |
+| Millésime d'acquisition / publication | Non affiché dans la vue couche | `cartes.gouv.fr/explor` | Date exacte d'acquisition/publication non confirmée |
+| CRS horizontal / vertical & métadonnées | Produit `Relief du sursol HD (MNS LiDAR HD)` présent (`EPSG:2154` / `IGN69` attendu selon spécifications) | `cartes.gouv.fr/explor` + spécifications `AUDIT_LIDAR_HD.md` | Densité réelle locale et précision absolue non certifiées |
+| Cohérence visuelle relative avec `BD TOPO` / `BD ORTHO` | Volumes bâtis et alignements urbains lisibles sur la Place de la République | `cartes.gouv.fr/explor` | Observation visuelle relative uniquement ; ne certifie pas la précision absolue |
