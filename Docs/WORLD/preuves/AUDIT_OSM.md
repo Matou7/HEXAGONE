@@ -21,9 +21,11 @@
 
 ## 4. Vérification locale sur D-013 (objets, tags ODbL et cohérence relative)
 - **Emprise contrôlée :** `X = [652 832 ; 653 832]`, `Y = [6 862 741 ; 6 863 741]` (`EPSG:2154`, centre `X = 653 332 m`, `Y = 6 863 241 m`, Place de la République / Paris 75011).
-- **Mode de consultation :** consultation ponctuelle non intrusive sur `openstreetmap.org` (`Phase 0`, sans extraction massive Overpass/PBF ni import Unreal Engine 5).
-- **Règle ODbL 1.0 :** distinguer strictement les tags communautaires `OSM` des sources `IGN` (`Licence Ouverte Etalab 2.0`) afin d'éviter toute contamination de licence.
+- **Mode de consultation :** interrogation ponctuelle via `Interroger les objets` sur `openstreetmap.org` autour du point rouge sur la Place de la République (`Phase 0`, sans extraction massive Overpass/PBF ni import Unreal Engine 5).
+- **Règle ODbL 1.0 :** `© Les contributeurs d'OpenStreetMap` (`ODbL 1.0`) ; les tags et libellés OSM sont isolés des sources `IGN` (`Licence Ouverte Etalab 2.0`).
 
-| Objet / Repère local sur D-013 | Type / Identifiant OSM (`node` / `way` / `relation`) | Tags relevés tels quels | Cohérence relative avec `BD TOPO` / `BD ORTHO` | Limites constatées |
+| Objet / Repère local sur D-013 | Type / Identifiant OSM (`node` / `way` / `relation`) | Tags / libellés relevés tels quels | Cohérence relative avec `BD TOPO` / `BD ORTHO` | Limites constatées |
 |---|---|---|---|---|
-| *Aucun objet encore consigné* | À relever | À relever | À vérifier | Disponibilité locale et qualité locale non encore évaluées sur `D-013` |
+| Route secondaire Rue du Temple | Non précisé (`node`/`way`/`relation` non détaillé dans la liste) | `Route secondaire Rue du Temple` (détail complet des tags `clé=valeur` non ouvert dans cette vue) | Cohérence relative avec la voirie `Rue du Temple` / `BD TOPO` (`TRONROUT0000000338279029`) | Précision contributive non garantie uniformément ; pas de certification absolue |
+| Chemin piéton #313420225 | Identifiant `#313420225` (type exact non précisé dans la liste) | `Chemin piéton #313420225` (tags détaillés non ouverts dans cette vue) | Cohérence relative avec les cheminements de la Place de la République | Attributs détaillés non relevés ici ; écart relatif uniquement |
+| Autres objets à proximité (ex. `Arbre #13071446988`, `Escalier #313420272`, `Quai ferroviaire #313420195`) | Identifiants `#13071446988`, `#313420272`, `#313420195` | Libellés tels quels dans le panneau `Objets à proximité` | Présence locale confirmée autour de la Place de la République | Éléments ponctuels ou souterrains/ferroviaires ; aucune certification absolue |
