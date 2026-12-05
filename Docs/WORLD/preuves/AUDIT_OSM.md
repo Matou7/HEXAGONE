@@ -18,3 +18,12 @@
 - **Attributs / éléments ciblés :** voies piétonnes/cyclables, traversées, accès, équipements et repères locaux sur `D-013`.
 - **Précision géométrique annoncée :** non garantie uniformément (donnée collaborative ; précision variable selon l'origine des tracés et la mise à jour locale).
 - **Limites de qualification :** la précision absolue locale sur `D-013` nécessite une référence géodésique / points de contrôle indépendants ; les futurs recouvrements avec `BD ORTHO`, `BD TOPO` et `LiDAR HD` mesureront uniquement des écarts relatifs inter-couches.
+
+## 4. Vérification locale sur D-013 (objets, tags ODbL et cohérence relative)
+- **Emprise contrôlée :** `X = [652 832 ; 653 832]`, `Y = [6 862 741 ; 6 863 741]` (`EPSG:2154`, centre `X = 653 332 m`, `Y = 6 863 241 m`, Place de la République / Paris 75011).
+- **Mode de consultation :** consultation ponctuelle non intrusive sur `openstreetmap.org` (`Phase 0`, sans extraction massive Overpass/PBF ni import Unreal Engine 5).
+- **Règle ODbL 1.0 :** distinguer strictement les tags communautaires `OSM` des sources `IGN` (`Licence Ouverte Etalab 2.0`) afin d'éviter toute contamination de licence.
+
+| Objet / Repère local sur D-013 | Type / Identifiant OSM (`node` / `way` / `relation`) | Tags relevés tels quels | Cohérence relative avec `BD TOPO` / `BD ORTHO` | Limites constatées |
+|---|---|---|---|---|
+| *Aucun objet encore consigné* | À relever | À relever | À vérifier | Disponibilité locale et qualité locale non encore évaluées sur `D-013` |
