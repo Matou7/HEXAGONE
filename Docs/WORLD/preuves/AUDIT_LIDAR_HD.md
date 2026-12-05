@@ -19,3 +19,14 @@
 - **Produits et classes ciblés :** nuage de points classifié (sol, bâti, végétation, sursol/infrastructures) et modèles altimétriques (MNT / MNS) sur le carré `1 000 m × 1 000 m`.
 - **Densité et précision géométrique annoncées :** densité moyenne nationale d'au moins `10 points/m²` ; spécifications nationales visant une exactitude altimétrique de l'ordre de `<= 10 cm à 20 cm` et planimétrique de l'ordre de `<= 20 cm à 50 cm` (selon classe, relief et végétation).
 - **Limites de qualification :** la précision absolue locale sur `D-013` nécessite une référence géodésique / points de contrôle indépendants ; les futurs recouvrements avec `BD ORTHO`, `BD TOPO` et `OSM` mesureront uniquement des écarts relatifs inter-couches.
+
+## 4. Vérification locale sur D-013 (campagne, dalle et métadonnées)
+- **Emprise contrôlée :** `X = [652 832 ; 653 832]`, `Y = [6 862 741 ; 6 863 741]` (`EPSG:2154` / `IGN69`, centre `X = 653 332 m`, `Y = 6 863 241 m`, Place de la République / Paris 75011).
+- **Mode de consultation :** consultation non intrusive des tableaux d'assemblage / couches `LiDAR HD` sur `cartes.gouv.fr` / `geoservices.ign.fr` (`Phase 0`, sans téléchargement de dalles LAZ/COPC ni import Unreal Engine 5).
+
+| Élément contrôlé sur D-013 | Valeur relevée telle quelle | Source / Vue consultée | Limites constatées |
+|---|---|---|---|
+| Campagne / bloc `LiDAR HD` Paris 75 | À relever | À relever | Disponibilité locale non encore confirmée sur `D-013` |
+| Dalle(s) couvrant `D-013` (`1 000 m × 1 000 m`) | À relever | À relever | Identifiant de dalle et chevauchement de dalles `1 km × 1 km` à vérifier |
+| Millésime d'acquisition / publication | À relever | À relever | Date exacte non confirmée tant que la dalle/campagne n'est pas relevée |
+| CRS horizontal / vertical & métadonnées | À relever | À relever | Densité réelle locale et précision absolue non certifiées |
