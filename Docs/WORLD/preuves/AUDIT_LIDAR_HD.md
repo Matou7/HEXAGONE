@@ -20,14 +20,13 @@
 - **Densité et précision géométrique annoncées :** densité moyenne nationale d'au moins `10 points/m²` ; spécifications nationales visant une exactitude altimétrique de l'ordre de `<= 10 cm à 20 cm` et planimétrique de l'ordre de `<= 20 cm à 50 cm` (selon classe, relief et végétation).
 - **Limites de qualification :** la précision absolue locale sur `D-013` nécessite une référence géodésique / points de contrôle indépendants ; les futurs recouvrements avec `BD ORTHO`, `BD TOPO` et `OSM` mesureront uniquement des écarts relatifs inter-couches.
 
-## 4. Vérification locale sur D-013 (campagne, dalle et métadonnées)
-- **Emprise contrôlée :** `X = [652 832 ; 653 832]`, `Y = [6 862 741 ; 6 863 741]` (`EPSG:2154` / `IGN69`, centre `X = 653 332 m`, `Y = 6 863 241 m`, Place de la République / Paris 75011).
-- **Mode de consultation :** consultation visuelle non intrusive sur `cartes.gouv.fr/explor` avec la couche `Relief du sursol HD (MNS LiDAR HD)` active au-dessus de `Relief du terrain HD (MNT LiDAR HD)`, `BD TOPO` et `Photographies aériennes` (`Phase 0`, sans téléchargement de dalles LAZ/COPC ni import Unreal Engine 5).
+## 4. Vérification locale sur D-013 (campagne, dalles, produits et état d'accès)
+- **Emprise contrôlée :** `X = [652 832 ; 653 832]`, `Y = [6 862 741 ; 6 863 741]` (`EPSG:2154`, centre `X = 653 332 m`, `Y = 6 863 241 m`, Place de la République / Paris 75011).
+- **Mode de consultation :** consultation non intrusive via visualiseur `cartes.gouv.fr`, fiche métadonnées XML `IGNF_MNT-LIDAR-HD` et carte de prévision au `03/12/2026` (`Phase 0`, sans téléchargement de dalles `LAZ`/`COPC` ni import Unreal Engine 5).
+- **Règle de qualification :** distinguer strictement `MNS` (sursol), `MNT` (terrain nu) et nuage de points classifié ; aucune certification de précision absolue locale à ce stade.
 
-| Élément contrôlé sur D-013 | Valeur relevée telle quelle | Source / Vue consultée | Limites constatées |
-|---|---|---|---|
-| Campagne / bloc `LiDAR HD` Paris 75 | Non affiché dans la vue couche | `cartes.gouv.fr/explor` (catalogue / pile des couches) | Nom de campagne/bloc IGN non confirmé sur cette vue |
-| Dalle(s) couvrant `D-013` (`1 000 m × 1 000 m`) | Rendu `MNS LiDAR HD` visible sur Place de la République / `D-013` | `cartes.gouv.fr/explor` (rendu cartographique) | Couverture visuelle confirmée ; identifiant de dalle `1 km × 1 km` non affiché ici |
-| Millésime d'acquisition / publication | Non affiché dans la vue couche | `cartes.gouv.fr/explor` | Date exacte d'acquisition/publication non confirmée |
-| CRS horizontal / vertical & métadonnées | Produit `Relief du sursol HD (MNS LiDAR HD)` présent (`EPSG:2154` / `IGN69` attendu selon spécifications) | `cartes.gouv.fr/explor` + spécifications `AUDIT_LIDAR_HD.md` | Densité réelle locale et précision absolue non certifiées |
-| Cohérence visuelle relative avec `BD TOPO` / `BD ORTHO` | Volumes bâtis et alignements urbains lisibles sur la Place de la République | `cartes.gouv.fr/explor` | Observation visuelle relative uniquement ; ne certifie pas la précision absolue |
+| Composante / Produit LiDAR HD | État constaté sur D-013 / vue | Campagne, dalle & date relevées | Précision / qualité | Limites & non-confirmations |
+|---|---|---|---|---|
+| `MNS` (`Relief du sursol HD (MNS LiDAR HD)`) | Disponibilité visuelle confirmée sur la Place de la République / `D-013` | Campagne, identifiant de dalle `1 km x 1 km` et date de vol locale non affichés sur la capture | Observation préliminaire uniquement ; précision absolue non certifiée | Visibilité `MNS` ne vaut pas validation de toute la chaîne ni de la dalle exacte |
+| `MNT` (fiche XML `IGNF_MNT-LIDAR-HD`) | Fiche métadonnées officielle `IGNF_MNT-LIDAR-HD` relevée (et maille bleue `MNT, MNS, MNH` sur la carte au `03/12/2026`) | Publication `2025-01-01`, révision `2026-09-30` / `2026-10-15`, période `2021-01-01`-`2026-01-01` ; dalle/campagne locale `D-013` non affichées | Spécifications fiche (grille `50 cm` / `5 m` à venir, `EPSG:2154`, restrictions `ZICAD`) ; précision absolue non certifiée | Dalle locale `1 km x 1 km` et campagne précise sur `D-013` non encore relevées ; pas de téléchargement |
+| Nuage de points classifié (`LAZ` / `COPC`) | Mentionné dans la fiche `IGNF_MNT-LIDAR-HD` et la légende de la carte au `03/12/2026` | Date d'acquisition locale et dalle `1 km x 1 km` sur `D-013` non affichées | Densité `>= 10 pts/m2` issue du descriptif général ; densité réelle locale non mesurée | Disponibilité locale effective et qualité non confirmées sans inspection de la dalle ; aucun téléchargement |
