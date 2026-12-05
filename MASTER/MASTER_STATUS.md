@@ -7,7 +7,7 @@
 - [x] Vision, contraintes, architecture cible et gouvernance documentées.
 - [x] Procédure de transmission inter-IA ajoutée au dépôt.
 - [x] Méthode de bilan et d'orientation stratégique en fin de palier documentée.
-- [x] Contrôle GitHub Actions du dépôt vérifié avec un résultat enregistré. (Dernier contrôle : `Run #77` — `SUCCESS` sur `1e1873f` ; précédents : `Run #76` sur `36758c2`, `Run #75` sur `ef790dc`, `Run #74` sur `00593bc`, `Run #73` sur `f78906a`, `Run #69` sur `db94bbf`)
+- [x] Contrôle GitHub Actions du dépôt vérifié avec un résultat enregistré. (Dernier contrôle enregistré : `Run #81` — `SUCCESS` sur `e1deebc` ; précédents : `Run #80` sur `8e78a05`, `Run #79` sur `c2d658f`, `Run #78` sur `543b05c`, `Run #77` sur `1e1873f`, `Run #76` sur `36758c2`)
 - [ ] Version exacte d'Unreal Engine choisie.
 - [ ] Projet Unreal créé.
 - [ ] Prototype jouable de la zone pilote.
@@ -47,9 +47,9 @@ Un statut COMPILÉ, TESTÉ ou VALIDÉ exige une preuve : date, commit, environne
 - **Phase 0** : Clôturée avec réserves. **Phase 1** : Verrouillée / non démarrée. Aucun téléchargement massif, aucune extraction Overpass/PBF, aucune modélisation, aucun import Unreal Engine 5.
 
 ## Synchronisation audit & CI (2026-12-05)
-- **Branche active :** `docs/socle-fondateur` (`main` non modifiée ; `101` commits d'avance / `0` de retard sur `origin/main` au commit `1e1873f`).
-- **Photographie synchronisée au commit `1e1873f` :** `1e1873f` (`docs(geo): consolidate I-003 synthesis, geodesy wording and MASTER sync (I-003)`, `101` commits d'avance sur `origin/main` — référence `5f2c0dd`).
+- **Branche active :** `docs/socle-fondateur` (`main` non modifiée ; `105` commits d'avance / `0` de retard sur `origin/main` au commit `e1deebc`).
+- **Photographie synchronisée au commit `e1deebc` :** `e1deebc` (`docs(world): add I-007/I-008 persistence rules and I-004..I-006 observation criteria`, `105` commits d'avance / `0` de retard sur `origin/main` — référence `5f2c0dd`).
 - **Dernier commit de clôture de palier audité :** `3216e32` (clôture formelle de `Phase 0` avec réserves, contrôlée par `Run #66` — `SUCCESS`).
-- **Dernier contrôle CI observé :** `Run #77` — `SUCCESS` (commit contrôlé : `1e1873f` ; historique précédent conservé : `Run #76` sur `36758c2`, `Run #75` sur `ef790dc`, `Run #74` sur `00593bc`, `Run #73` sur `f78906a` et `Run #69` sur `db94bbf` ; ne vaut pas validation scientifique des données géographiques ni faisabilité moteur).
+- **Dernier contrôle CI observé :** `Run #81` — `SUCCESS` (commit contrôlé : `e1deebc` ; historique précédent conservé : `Run #80` sur `8e78a05`, `Run #79` sur `c2d658f`, `Run #78` sur `543b05c`, `Run #77` sur `1e1873f` et `Run #76` sur `36758c2` ; ne vaut pas validation scientifique des données géographiques, de la persistance ni de la faisabilité moteur).
 - **Emprise active :** `D-013` (`X = [652 832 ; 653 832]`, `Y = [6 862 741 ; 6 863 741]`, `EPSG:2154`, `1 000 m × 1 000 m`) ; `D-012` marquée `Remplacée` ; `D-010` et `D-011` conservées.
-- **État des étapes et issues :** `Phase 0` **clôturée avec réserves** (bilan archivé dans `Docs/WORLD/bilans/BILAN_PHASE_0.md` ; critères de sortie enrichis dans `MASTER/MASTER_ROADMAP.md`) ; `I-002` résolue avec réserve de précision absolue ; `I-003` **ouverte** (synthèse `Docs/WORLD/preuves/SYNTHESE_I003_D013.md` et 5 audits consolidés avec réserves) ; `I-009` **ouverte** (diagnostic matériel de référence et règles de portabilité multi-PC Windows consignés dans `MASTER/MASTER_PERFORMANCE.md`, plafonds provisoires non validés par mesure) ; `Phase 1` **verrouillée / non démarrée** ; aucun téléchargement massif ni import Unreal Engine 5.
+- **État des étapes et issues :** `Phase 0` **clôturée avec réserves** (bilan archivé dans `Docs/WORLD/bilans/BILAN_PHASE_0.md` ; critères de sortie enrichis dans `MASTER/MASTER_ROADMAP.md`) ; `I-002` résolue avec réserve de précision absolue ; `I-003` **ouverte** (synthèse `Docs/WORLD/preuves/SYNTHESE_I003_D013.md` et 5 audits consolidés avec réserves) ; `I-004` à `I-008` **ouvertes** (cadrage documentaire enrichi dans `MASTER/MASTER_WORLD_PERSISTENCE.md` et `MASTER/MASTER_WORLD_GENERATION.md`, non validé techniquement) ; `I-009` **ouverte** (diagnostic matériel de référence et règles de portabilité multi-PC Windows consignés dans `MASTER/MASTER_PERFORMANCE.md`, plafonds provisoires non validés par mesure) ; `Phase 1` **verrouillée / non démarrée** ; aucun téléchargement massif ni import Unreal Engine 5.
