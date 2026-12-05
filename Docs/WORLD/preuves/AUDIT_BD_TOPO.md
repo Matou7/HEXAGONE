@@ -6,8 +6,8 @@
 
 ## 1. Identification officielle et métadonnées
 - **Producteur :** Institut national de l'information géographique et forestière (IGN).
-- **Produit / collection officiel :** `BD TOPO®` Version 3.x (identifiant catalogue `IGNF_BD-TOPO` — documentation produit : `https://geoservices.ign.fr/bdtopo` ; catalogue : `https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_BD-TOPO`).
-- **Millésime / rythme d'édition :** publication trimestrielle officielle IGN (mars, juin, septembre, décembre) ; millésime exact et attributs `DATE_APPARITION` / `DATE_MODIFICATION` sur Paris `75` / `D-013` à relever lors du contrôle local.
+- **Produit / collection officiel :** `BD TOPO®` version 3.5 relevée sur la fiche `cartes.gouv.fr` (identifiant catalogue `IGNF_BD-TOPO` — documentation produit : `https://geoservices.ign.fr/bdtopo` ; catalogue : `https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_BD-TOPO`).
+- **Millésime / rythme d'édition :** fiche `cartes.gouv.fr` (consultée le 2026-12-05 via `bdtopofiche.png`) indiquant `Mis à jour il y a 24 jours • Mise à jour continue` en version 3.5 (avec `BD TOPO® Express` hebdomadaire depuis mai 2025 et `Différentiel BD TOPO®` entre éditions trimestrielles de 3 mois) ; millésime global unique absent du panneau couche web et attributs `date_modification` propres à chaque objet relevés en Section 4.
 - **Couverture sur D-013 (1 000 m × 1 000 m) :** couverture nationale complète par département (Paris `75` inclus) selon les spécifications IGN ; vérification attributaire locale consignée en Section 4 sur `D-013` (`BATIMENT0000000245187724` et `TRONROUT0000000338279029`) ; millésime global unique non affiché dans le panneau couche.
 - **CRS officiel :** `EPSG:2154` (RGF93 / Lambert-93) pour la planimétrie en France métropolitaine et `IGN69` (`EPSG:5720`) pour l'altimétrie (diffusion flux web WFS/WMS également disponible en `EPSG:3857` / `EPSG:4326`).
 
