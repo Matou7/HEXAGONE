@@ -25,8 +25,13 @@ Régression, sauvegardes, performances, stabilité et expérience. **Sortie :** 
 ## Cadrage actif — D-013 (Phase 0 clôturée avec réserves — Phase 1 verrouillée / non démarrée)
 
 - **Référence active (D-013 — Option 2 / Variante B)** : centre X = 653 332 m, Y = 6 863 241 m (EPSG:2154), bornes X = [652 832 ; 653 832], Y = [6 862 741 ; 6 863 741], emprise 1 000 m x 1 000 m (D-012 marquée Remplacée).
-- **État des issues** : I-002 résolue sur définition géométrique et documentaire (précision absolue du géoréférencement non certifiée) ; I-003 ouverte (audit dans l'ordre officiel BD ORTHO → BD TOPO → LiDAR HD → OSM sur le carré D-013, avec la géodésie en contrôle transversal ; RGE ALTI en complément éventuel).
-- **Garde-fous** : aucun téléchargement sans autorisation explicite, aucune modélisation, aucun import Unreal Engine, Phase 1 non démarrée.
+- **État des issues (`I-001` à `I-010`)** :
+  - `I-002` résolue sur définition géométrique et documentaire (précision absolue du géoréférencement non certifiée).
+  - `I-001` ouverte : 6 critères d'évaluation et méthode d'arbitrage à 3 niveaux formalisés ; **aucune version d'Unreal Engine sélectionnée** à ce stade.
+  - `I-003` ouverte : audit dans l'ordre officiel `BD ORTHO` → `BD TOPO` → `LiDAR HD` → `OSM` sur le carré `D-013`, avec la géodésie en contrôle transversal (`RGE ALTI` en complément éventuel) et séparation stricte des licences (`Licence Ouverte Etalab 2.0` vs `ODbL 1.0`).
+  - `I-004` à `I-010` ouvertes : critères d'observation (`I-004`, `I-005`, `I-006`), convention d'identifiants `Stratégie A` et sauvegarde/migration (`I-007`, `I-008`), matériel de référence et portabilité multi-PC Windows (`I-009`), et sobriété de production solo à `0 €` (`I-010`) documentés sans validation technique ni mesure pratique.
+- **Conditions d'entrée en `Phase 1`** : maintien de `Phase 1` verrouillée tant que le propriétaire n'a pas autorisé explicitement son ouverture ; aucun téléchargement massif, aucun achat, aucun projet ni import Unreal Engine 5, et aucune mesure présentée comme acquise avant exécution reproductible.
+- **Garde-fous** : aucun téléchargement sans autorisation explicite, aucune modélisation, aucun import Unreal Engine, `Phase 1` verrouillée / non démarrée, branche `main` (`5f2c0dd`) intacte.
 
 ## Critères de sortie de Phase 0 (enrichis — 2026-12-05)
 La clôture formelle de la **Phase 0** ne se limite pas au seul `périmètre pilote approuvé` ; elle exige :

@@ -95,9 +95,17 @@ Le propriétaire doit fournir ou autoriser séparément tout accès externe néc
 
 ## Directives de reprise et interdictions (référence D-013 active)
 
-- Utiliser D-013 active (X = 653 332 m, Y = 6 863 241 m, EPSG:2154, bornes X = [652 832 ; 653 832], Y = [6 862 741 ; 6 863 741], emprise 1 000 m × 1 000 m) ; D-012 est marquée Remplacée ; D-010 et D-011 sont conservées dans l'historique des décisions.
-- Reprendre I-003 sans rouvrir I-002 (résolue sur définition géométrique et documentaire ; précision absolue du géoréférencement non certifiée) ; vérifier sur le carré D-013 la disponibilité réelle et la conformité des sources dans l'ordre officiel I-003 (BD ORTHO → BD TOPO → LiDAR HD → OSM), en conservant la géodésie comme vérification transversale de l'ancrage et des référentiels.
-- **Interdictions** : aucun téléchargement sans autorisation explicite, aucun démarrage de la Phase 1, aucun import Unreal Engine, aucune modification de main sans accord explicite.
+- **Photographie de reprise de référence :** branche `docs/socle-fondateur` au commit `67ffd2e` (`Run #86` — `SUCCESS`, `110` commits d'avance / `0` de retard sur `origin/main` à `5f2c0dd`) ; `Phase 0` clôturée avec réserves (`3216e32` / `Run #66`), `Phase 1` verrouillée / non démarrée.
+- **Emprise active :** utiliser `D-013` active (`X = 653 332 m`, `Y = 6 863 241 m`, `EPSG:2154`, bornes `X = [652 832 ; 653 832]`, `Y = [6 862 741 ; 6 863 741]`, emprise `1 000 m × 1 000 m`) ; `D-012` est marquée `Remplacée` (`D-005` reste `À confirmer`) ; `D-010` et `D-011` sont conservées dans l'historique des décisions.
+- **État global des issues (`I-001` à `I-010`) :**
+  - `I-002` : résolue sur définition géométrique et documentaire (précision absolue du géoréférencement non certifiée).
+  - `I-001` (ouverte) : 6 critères d'évaluation et méthode d'arbitrage à 3 niveaux (éligibilité documentaire, adéquation théorique, validation pratique différée à l'ouverture de `Phase 1`) ; aucune version d'Unreal Engine sélectionnée.
+  - `I-003` (ouverte) : ordre officiel (`BD ORTHO` → `BD TOPO` → `LiDAR HD` → `OSM`), géodésie en contrôle transversal, `RGE ALTI` en complément éventuel, et séparation stricte `Licence Ouverte Etalab 2.0` vs `ODbL 1.0`.
+  - `I-004`, `I-005`, `I-006` (ouvertes) : critères d'observation consignés dans `MASTER/MASTER_WORLD_GENERATION.md` pour la densité urbaine, les PNJ/Civils et la circulation, et le streaming spatial, sans mesure pratique ni validation moteur.
+  - `I-007` et `I-008` (ouvertes) : convention d'identifiants stables (`I-007` — `Stratégie A` : 5 exigences + 3 règles supplémentaires, format technique concret ouvert, blocage d'écrasement sur collision à durcir avant implémentation) et règles de sauvegarde/migration dans `MASTER/MASTER_WORLD_PERSISTENCE.md`, non validées par des tests.
+  - `I-009` (ouverte) : matériel de référence (`i5-12400F`, `16 Go` DDR4 `2133 MT/s` sans XMP, `RTX 3060 Ti 8 Go`, Windows 11 Pro Build 26300, SSD NVMe MSI M450 + SSD SATA Kingston SUV400) et règles de portabilité multi-PC Windows dans `MASTER/MASTER_PERFORMANCE.md` ; budgets mémoire/seuils provisoires non mesurés.
+  - `I-010` (ouverte) : sobriété de production solo à `0 €` dans `MASTER/MASTER_WORLD_GENERATION.md` (`Zone A / B / C` sur `D-013`, 4 familles d'actifs / ressources, 3 goulets d'étranglement), validation reportée à une tranche verticale future.
+- **Point focal de reprise :** poursuivre la consolidation documentaire (notamment l'éligibilité documentaire de niveau 1 d'`I-001` sans installation ni choix de version) avant toute demande d'ouverture de `Phase 1`.
+- **Interdictions :** aucun téléchargement massif ni extraction Overpass/PBF, aucun achat matériel ou logiciel, aucun serveur payant requis pour le solo, aucune installation ni création de projet ou import Unreal Engine 5, aucun benchmark, aucun démarrage de `Phase 1`, aucune modification de `main` (`5f2c0dd`) sans accord explicite.
 
 **Règle finale :** une IA entrante doit d'abord comprendre et vérifier, ensuite seulement proposer ou modifier.
-

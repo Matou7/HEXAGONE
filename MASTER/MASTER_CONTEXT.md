@@ -12,7 +12,10 @@ HEXAGONE est un jeu original d'action-aventure en monde ouvert, à la troisième
 - C++ pour les fondations structurantes, Blueprints pour assemblage/prototypage, Blender pour les ressources 3D.
 
 ## Machine de référence connue
-Windows 11 Pro, Intel i5-12400F, 16 Go de mémoire vive, RTX 3060 Ti 8 Go. Cible de prototypage uniquement ; aucune garantie de performances finales.
+Windows 11 Pro (Build 26300), Intel Core i5-12400F, 16 Go DDR4 — 2133 MT/s — sans XMP, RTX 3060 Ti 8 Go VRAM, stockage SSD NVMe MSI M450 + SSD SATA Kingston SUV400. Cible de prototypage uniquement ; aucune garantie de performances finales.
+
+## État de phase et sélection moteur
+`Phase 0` clôturée avec réserves ; `Phase 1` verrouillée / non démarrée ; le moteur exact n'est pas encore sélectionné (`I-001` ouverte).
 
 ## Monde
 Approche hybride : données géographiques ouvertes si leur licence le permet, création manuelle des lieux importants, génération contrôlée des éléments secondaires. La géographie doit rester déterministe et cohérente ; pas de régénération aléatoire à chaque approche.
