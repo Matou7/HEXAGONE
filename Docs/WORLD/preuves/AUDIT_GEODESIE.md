@@ -2,7 +2,7 @@
 
 - **Emprise active (D-013) :** centre `X = 653 332 m`, `Y = 6 863 241 m`, `EPSG:2154`, bornes `X = [652 832 ; 653 832]`, `Y = [6 862 741 ; 6 863 741]`, `1 000 m × 1 000 m` (Paris 75011 / Place de la République).
 - **Rôle transversal :** évaluer un ancrage absolu indépendant (distinct des écarts relatifs entre `BD ORTHO`, `BD TOPO`, `LiDAR HD` et `OSM` qui peuvent partager un même décalage).
-- **Statut de qualification :** Non vérifiée (Serveur de Fiches IGN signalé en maintenance ; aucun repère géodésique ou de nivellement local relevé ni validé sur `D-013` ; précision absolue locale non certifiée).
+- **Statut de qualification :** Non vérifiée (contrôle du `2026-12-05` : `Géodésie (réseau de détail)` a retourné des métriques techniques JVM/Prometheus/Tomcat/GeoServer brutes au lieu d'une fiche de repère exploitable ; aucun repère géodésique ou de nivellement local relevé ni validé sur `D-013` ; précision absolue locale non certifiée).
 
 ## 1. Niveaux de preuve exiges
 - **1. Produit national documenté :** spécifications officielles, systèmes de référence (`EPSG:2154` / `IGN69`) et licences décrits.
@@ -18,8 +18,8 @@
 
 ## 3. Relevé des repères IGN consultés autour de D-013
 - **Emprise de recherche :** `X = [652 832 ; 653 832]`, `Y = [6 862 741 ; 6 863 741]` (`EPSG:2154` / `IGN69`) et abords immédiats de la Place de la République (Paris 75011).
-- **Constat d'accès :** Serveur de Fiches IGN signalé en maintenance ; aucun repère local autour de `D-013` n'a pu être relevé ni validé à ce stade.
+- **Constat d'accès (`2026-12-05`) :** consultation non intrusive sur `cartes.gouv.fr` avec les couches géodésiques sélectionnées ; le retour sur `Géodésie (réseau de détail)` a produit un flux brut de métriques JVM/JMX/Catalina/GeoServer (`jvm_memory_bytes_used`, `Catalina_DataSource_...`) sans fiche de repère exploitable ; aucun repère local autour de `D-013` n'a pu être relevé ni validé à ce stade (`Phase 0`, sans téléchargement massif ni import Unreal Engine 5).
 
 | Identifiant / Matricule | Type (Planimétrie XY / Nivellement Z) | Coordonnées & CRS (`EPSG:2154` / `IGN69`) | Précision officielle | État fiche & visibilité `cpaut.png` | Exploitabilité et limites |
 |---|---|---|---|---|---|
-| *Aucun repère relevé* | Non déterminé | Non déterminé | Non déterminé | Serveur de Fiches IGN en maintenance ; non vérifié sur `cpaut.png` | Non exploitable à ce stade ; aucune certification absolue locale sur `D-013` |
+| *Aucun repère relevé* | Non déterminé | Non déterminé | Non déterminé | Retour anomalie JVM/GeoServer le `2026-12-05` sur `Géodésie (réseau de détail)` ; non vérifié sur `cpaut.png` | Non exploitable à ce stade ; aucun repère inventé ; aucune certification de précision absolue locale sur `D-013` |
