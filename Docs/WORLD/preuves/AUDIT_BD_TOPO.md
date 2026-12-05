@@ -20,3 +20,13 @@
 - **Thèmes / classes d'objets visés :** thème *Bâti* (`BATIMENT` : emprises au sol, `HAUTEUR`, `ALTITUDE_MIN_SOL`, `ALTITUDE_MIN_TOIT`, `NATURE`), thème *Transport* (`TRONCON_DE_ROUTE`, `EQUIPEMENT_DE_TRANSPORT`), thème *Zones d'activité ou d'intérêt* (`ZONE_D_ACTIVITE_OU_D_INTERET`) autour de la Place de la République.
 - **Précision géométrique annoncée (spécifications IGN) :** classe métrique à pluri-métrique selon la source de levé (typiquement `~0,5 m à 1 m` pour les objets issus de levés récents / photogrammétrie / LiDAR, jusqu'à `~2,5 m` sur des objets anciens ; hauteurs de bâtiments dérivées avec une incertitude typique de `1 m à 2 m`).
 - **Limites de qualification :** la précision absolue locale sur `D-013` reste non certifiée tant qu'une confrontation à des points de contrôle indépendants n'est pas réalisée ; les futurs recouvrements avec `BD ORTHO`, `LiDAR HD` et `OSM` mesureront uniquement des écarts relatifs inter-couches.
+
+## 4. Vérification locale sur D-013 (disponibilité, attributs et calage relatif)
+- **Emprise contrôlée :** `X = [652 832 ; 653 832]`, `Y = [6 862 741 ; 6 863 741]` (`EPSG:2154`, centre `X = 653 332 m`, `Y = 6 863 241 m`, Place de la République / Paris 75011).
+- **Mode de consultation :** consultation ponctuelle de couche et d'info-bulles sur `cartes.gouv.fr/explor` (`Phase 0`, sans téléchargement massif ni import Unreal Engine 5).
+- **Millésime / date de couche relevée localement :** à renseigner depuis les métadonnées de couche ou les attributs d'objets consultés.
+- **Alignement visuel relatif avec `BD ORTHO` (`27-08-2024`, `20 cm`) :** à consigner (alignement général des toitures/emprises et axes de voirie ; mesure uniquement un écart relatif inter-couches, non une précision absolue).
+
+| Objet / Repère local sur D-013 | Classe / Thème (`BATIMENT`, `TRONCON_DE_ROUTE`, etc.) | Attributs relevés (`HAUTEUR`, altitudes, dates) | Cohérence visuelle avec `BD ORTHO` | Limites constatées |
+|---|---|---|---|---|
+| *Aucun objet encore consigné* | À relever | À relever | À vérifier | Disponibilité locale et qualité locale non encore évaluées sur `D-013` |
