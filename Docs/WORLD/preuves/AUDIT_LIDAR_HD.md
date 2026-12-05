@@ -13,7 +13,7 @@
 ## 2. Licence et conditions d'utilisation
 - **Licence applicable :** **Licence Ouverte / Open Licence version 2.0 (Etalab)** (réutilisation libre, y compris commerciale, sous réserve de mention de paternité).
 - **Mention d'attribution requise :** citer explicitement le producteur et la campagne/ressource, ex. : `Source : IGN — LiDAR HD (campagne à préciser), Licence Ouverte Etalab 2.0`.
-- **Restrictions / garde-fous projet :** aucun téléchargement de nuage de points ou dalle ni import Unreal Engine 5 en `Phase 0` ; budget cible `0 €`, aucun serveur payant requis pour le solo.
+- **Restrictions / garde-fous projet :** `Phase 0` clôturée avec réserves (`I-003` ouverte) et `Phase 1` verrouillée / non démarrée ; aucun téléchargement de nuage de points `LAZ`/`COPC` ou dalle ni import Unreal Engine 5 ; budget cible `0 €`, aucun serveur payant requis pour le solo.
 
 ## 3. Densité, contenu 3D et qualification de la précision
 - **Produits et classes ciblés :** nuage de points classifié (sol, bâti, végétation, sursol/infrastructures) et modèles altimétriques (MNT / MNS) sur le carré `1 000 m × 1 000 m`.
