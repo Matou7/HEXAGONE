@@ -7,7 +7,7 @@
 - [x] Vision, contraintes, architecture cible et gouvernance documentées.
 - [x] Procédure de transmission inter-IA ajoutée au dépôt.
 - [x] Méthode de bilan et d'orientation stratégique en fin de palier documentée.
-- [x] Contrôle GitHub Actions du dépôt vérifié avec un résultat enregistré. (Run #61 (commit de reference audite c878caba ; HEAD local 291e748) — SUCCESS (déclenché sur `3c09957` ; dernier commit poussé sur `docs/socle-fondateur` : `291e748` ; valide les contrôles documentaires du workflow, pas les données géographiques)
+- [x] Contrôle GitHub Actions du dépôt vérifié avec un résultat enregistré. (Run #63 (SUCCESS ; commit de reference da2bf13)
 - [ ] Version exacte d'Unreal Engine choisie.
 - [ ] Projet Unreal créé.
 - [ ] Prototype jouable de la zone pilote.
@@ -45,8 +45,9 @@ Un statut COMPILÉ, TESTÉ ou VALIDÉ exige une preuve : date, commit, environne
 - **I-002** : Résolu sur définition géométrique et documentaire (D-013 active : X = 653 332 m, Y = 6 863 241 m, EPSG:2154, bornes X = [652 832 ; 653 832], Y = [6 862 741 ; 6 863 741]), avec **précision absolue du géoréférencement non certifiée**. D-012 marquée Remplacée.
 - **I-003** : Ouverte (ordre officiel : `BD ORTHO` vérifiée avec réserves [preuve `Docs/WORLD/preuves/cpaut.png` archivée ; audit Docs/WORLD/preuves/AUDIT_BD_ORTHO.md et Licence Ouverte Etalab 2.0 documentés ; précision planimétrique absolue locale reste non certifiée], `BD TOPO` disponibilité locale confirmée sur D-013 [audit Docs/WORLD/preuves/AUDIT_BD_TOPO.md : `BATIMENT0000000245187724`, `TRONROUT0000000338279029`] ; qualité en observation préliminaire et précision absolue non certifiée, `LiDAR HD` vérifiée avec réserves sur D-013 [audit Docs/WORLD/preuves/AUDIT_LIDAR_HD.md : `MNS` visible sur D-013, fiche XML `IGNF_MNT-LIDAR-HD` et carte au `03/12/2026` consignées] ; campagne/dalle/millésime locaux, disponibilité effective sur le carré de 1 km2, nuage classifié vérifié et précision absolue non certifiés, `OSM` disponibilité locale confirmée autour de la Place de la République / D-013 [audit Docs/WORLD/preuves/AUDIT_OSM.md : `node 338489577` `X=653294.43 m / Y=6863227.57 m`, `way` cyclable Boulevard de Magenta v16, `way 63645082` Bâtiment v8] ; qualité en observation préliminaire, ID/coordonnées `way` à compléter et précision absolue non certifiée ; `Géodésie` vérifiée avec réserves au `2026-12-05` [audit Docs/WORLD/preuves/AUDIT_GEODESIE.md : anomalies d'accès/`429` sur `cartes.gouv.fr` consignées, complétées par 8 repères de nivellement `EN SERVICE` (`2011`) autour de `Place de la République` sur `D-013` via Paris Data `plan-de-voirie-repere-de-nivellement` (ODbL), avec `ALTITUDE_NVP` et `ALTITUDE_IGN69` distincts et reprojetés `EPSG:2154` ; précision planimétrique absolue `XY` cartographique non certifiée et rattachement géodésique IGN complet non établi] ; `RGE ALTI` traité comme source complémentaire éventuelle après ce cadre).
 - **Phase 0** : Ouverte. **Phase 1** : Non démarrée. Aucun téléchargement, aucune modélisation, aucun import Unreal Engine.
+
 ## Synchronisation audit & CI (2026-12-05)
-- **Branche active :** `docs/socle-fondateur` (`main` non modifiée ; `85` commits d'avance / `0` de retard sur `main` constatés lors du dernier audit).
-- **Dernier commit local pousse :</strong> `291e748` (`291e7482bcd96224ca6163856fb6a7f8e265457f`) ; dernier commit audite avec `Run #61` (`SUCCESS`) : `c878caba`.
-- **Emprise active :</strong> `D-013` (`X = [652 832 ; 653 832]`, `Y = [6 862 741 ; 6 863 741]`, `EPSG:2154`, `1 000 m x 1 000 m`).
-- **Etat des etapes :</strong> `I-002` résolue avec réserve de précision absolue ; `I-003` **ouverte** ; `Phase 0` **ouverte** ; `Phase 1` **verrouillée / non démarrée** ; aucun téléchargement massif ni import Unreal Engine 5.
+- **Branche active :** `docs/socle-fondateur` (`main` non modifiée ; `87` commits d'avance / `0` de retard sur `main`).
+- **Dernier commit pousse et audite :** `da2bf13` (`Run #63` ? `SUCCESS`).
+- **Emprise active :** `D-013` (`X = [652 832 ; 653 832]`, `Y = [6 862 741 ; 6 863 741]`, `EPSG:2154`, `1 000 m x 1 000 m`).
+- **Etat des etapes :** `I-002` résolue avec réserve de précision absolue ; `I-003` **ouverte** ; `Phase 0` **ouverte** ; `Phase 1` **verrouillée / non démarrée** ; aucun téléchargement massif ni import Unreal Engine 5.
