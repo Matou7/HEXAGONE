@@ -29,3 +29,15 @@ Ordre d'examen obligatoire : **BD ORTHO** -> **BD TOPO** -> **LiDAR HD** -> **OS
 | Géodésie (contrôle transversal) | Ancrage absolu indépendant (`EPSG:2154` / `IGN69`) | Vérifiée avec réserves (2026-12-05) | Audit Docs/WORLD/preuves/AUDIT_GEODESIE.md ; anomalies/`429` `cartes.gouv.fr` + 8 repères nivellement `EN SERVICE` (`2011`) Place de la République sur `D-013` (Paris Data ODbL, `ALTITUDE_NVP`/`ALTITUDE_IGN69` séparés, reprojetés `EPSG:2154`) ; précision planimétrique `XY` cartographique non certifiée et rattachement géodésique IGN complet non établi |
 
 - **Source complémentaire éventuelle (RGE ALTI)** : à examiner uniquement comme complément altimétrique après le cycle principal BD ORTHO → BD TOPO → LiDAR HD → OSM ; la géodésie sert de contrôle transversal de l'ancrage et des référentiels.
+
+### Sous-risques consolidés de I-003 (synthèse `Docs/WORLD/preuves/SYNTHESE_I003_D013.md`)
+
+| Sous-risque I-003 | État actuel | Portée / limite documentaire |
+|---|---|---|
+| Licences et attribution (Etalab 2.0 / ODbL 1.0) | Documentées | Séparation `ODbL 1.0` (OSM / Paris Data) et Licence Ouverte Etalab 2.0 (IGN) consignée |
+| Couverture locale sur `D-013` | Partiellement confirmée | `BD ORTHO` `20 cm` (`27-08-2024`), objets `BD TOPO` v3.5 et `OSM`, `MNS` visible, 8 repères `2011` ; dalle/campagne `LiDAR HD` à confirmer |
+| Précision relative inter-couches | Observée | Écarts relatifs et 2 croisements altimétriques indicatifs sans valoir certification absolue |
+| Précision absolue `XY` et `Z` | Non certifiée | Pas de certification planimétrique absolue ni de rattachement géodésique IGN complet ; EMQ `75` absente de `RCQ_BDORTHO.zip` |
+| Disponibilité `LAZ`/`COPC` locale | Non confirmée | Aucun téléchargement ; disponibilité effective et densité locale sur `D-013` non confirmées |
+| Présence physique des repères (2026) | Non vérifiée | Fiches `2011` `EN SERVICE` et précision `XY` cartographique ; contrôle terrain 2026 non effectué |
+| Complétude des objets `OSM` | Incomplète | ID du `way` cyclable (Boulevard de Magenta `#16`) et coordonnées des deux `way` absents des captures ponctuelles |

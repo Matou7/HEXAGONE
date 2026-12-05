@@ -6,7 +6,7 @@
 
 ## 1. Niveaux de preuve exiges
 - **1. Produit national documenté :** spécifications officielles, systèmes de référence (`EPSG:2154` / `IGN69`) et licences décrits.
-- **2. Disponibilité locale confirmée :** identification de repères / points d'appui pertinents autour de `D-013`, accessibilité et présence physique éventuelle constatées.
+- **2. Disponibilité documentaire et état d'observation :** distinction explicite entre disponibilité documentaire (repères recensés dans un jeu officiel autour de `D-013`), présence physique sur le terrain en 2026 (non vérifiée) et exploitabilité altimétrique / planimétrique (soumise aux incertitudes et à l'absence de certification absolue).
 - **3. Qualité locale évaluée :** précision du repère jugée suffisante pour contrôler l'orthophoto / socle, méthode de comparaison indépendante consignée et limites explicitées sans prétendre à une certification si les conditions ne sont pas réunies.
 
 ## 2. Protocole d'audit géodésique sur D-013
