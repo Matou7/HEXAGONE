@@ -10,7 +10,7 @@
 | I-006 | Streaming | Pop-in, frontières incohérentes, pics mémoire | Tester transitions et voisinage | Ouvert |
 | I-007 | Persistance | Perte ou duplication d'état | Définir identifiants et migrations | Ouvert |
 | I-008 | Sauvegarde | Corruption ou régression | Définir format versionné et tests | Ouvert |
-| I-009 | Performances | 8 Go VRAM et 16 Go RAM potentiellement limitants | Mesurer tôt et ajuster la portée | Ouvert |
+| I-009 | Performances | 8 Go VRAM et 16 Go RAM (1×16 Go @ 2133 MT/s) limitants ; portabilité sur d'autres PC Windows | Conserver config de référence sans achat/XMP, concevoir portable multi-PC Windows (chemins relatifs, scalabilité) et mesurer tôt | Ouvert (diagnostic matériel enregistré le 2026-12-05 ; seuils à valider sur scène grise Phase 1) |
 | I-010 | Coût de production | Volume d'actifs sous-estimé | Construire une tranche verticale | Ouvert |
 
 Aucun risque n'est clos sans preuve de résolution ou acceptation explicite.
