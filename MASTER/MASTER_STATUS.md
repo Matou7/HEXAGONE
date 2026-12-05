@@ -1,13 +1,13 @@
 # MASTER_STATUS — État officiel
 
-$12026-12-05 — **État global : CONCEPTION**
+2026-12-05 — **État global : CONCEPTION**
 
 ## Réalité actuelle
 - [x] Dépôt documentaire initialisé sur la branche de travail.
 - [x] Vision, contraintes, architecture cible et gouvernance documentées.
 - [x] Procédure de transmission inter-IA ajoutée au dépôt.
 - [x] Méthode de bilan et d'orientation stratégique en fin de palier documentée.
-- [x] Contrôle GitHub Actions du dépôt vérifié avec un résultat enregistré. (Run #46 - SUCCESS (commit a6f88bcc) / run `47391240898` `SUCCESS` sur commit `a814d5c`, URL : `https://github.com/Matou7/HEXAGONE/actions/runs/47391240898` — contrôle strictement documentaire de présence/non-vacuité des fichiers requis et d'absence de marqueurs de conflit ; ne valide ni la géographie, ni la licence/précision des données, ni le fonctionnement du jeu).
+- [x] Contrôle GitHub Actions du dépôt vérifié avec un résultat enregistré. (Run #48 - SUCCESS (commit 7abc317) / run `47391240898` `SUCCESS` sur commit `a814d5c`, URL : `https://github.com/Matou7/HEXAGONE/actions/runs/47391240898` — contrôle strictement documentaire de présence/non-vacuité des fichiers requis et d'absence de marqueurs de conflit ; ne valide ni la géographie, ni la licence/précision des données, ni le fonctionnement du jeu).
 - [ ] Version exacte d'Unreal Engine choisie.
 - [ ] Projet Unreal créé.
 - [ ] Prototype jouable de la zone pilote.
@@ -43,6 +43,6 @@ Un statut COMPILÉ, TESTÉ ou VALIDÉ exige une preuve : date, commit, environne
 ## Statut I-002, I-003 et phases (référence D-013 active)
 
 - **I-002** : Résolu sur définition géométrique et documentaire (D-013 active : X = 653 332 m, Y = 6 863 241 m, EPSG:2154, bornes X = [652 832 ; 653 832], Y = [6 862 741 ; 6 863 741]), avec **précision absolue du géoréférencement non certifiée**. D-012 marquée Remplacée.
-- **I-003** : Ouverte (ordre officiel : `BD ORTHO` vérifiée avec réserves [preuve `Docs/WORLD/preuves/cpaut.png` archivée ; audit Docs/WORLD/preuves/AUDIT_BD_ORTHO.md et Licence Ouverte Etalab 2.0 documentés ; précision planimétrique absolue locale reste non certifiée], `BD TOPO` disponibilité locale confirmée sur D-013 [audit Docs/WORLD/preuves/AUDIT_BD_TOPO.md : `BATIMENT0000000245187724`, `TRONROUT0000000338279029`] ; qualité en observation préliminaire et précision absolue non certifiée, `LiDAR HD` disponibilité visuelle locale confirmée sur D-013 (`Relief du sursol HD (MNS LiDAR HD)`) [audit Docs/WORLD/preuves/AUDIT_LIDAR_HD.md] ; campagne/dalle/millésime non affichés et précision absolue non certifiée, `OSM` disponibilité locale confirmée autour de la Place de la République / D-013 [audit Docs/WORLD/preuves/AUDIT_OSM.md : `Route secondaire Rue du Temple`, `#313420225`] ; qualité en observation préliminaire et précision absolue non certifiée ; `RGE ALTI` traité comme source complémentaire éventuelle après ce cadre).
+- **I-003** : Ouverte (ordre officiel : `BD ORTHO` vérifiée avec réserves [preuve `Docs/WORLD/preuves/cpaut.png` archivée ; audit Docs/WORLD/preuves/AUDIT_BD_ORTHO.md et Licence Ouverte Etalab 2.0 documentés ; précision planimétrique absolue locale reste non certifiée], `BD TOPO` disponibilité locale confirmée sur D-013 [audit Docs/WORLD/preuves/AUDIT_BD_TOPO.md : `BATIMENT0000000245187724`, `TRONROUT0000000338279029`] ; qualité en observation préliminaire et précision absolue non certifiée, `LiDAR HD` disponibilité visuelle locale confirmée sur D-013 (`Relief du sursol HD (MNS LiDAR HD)`) [audit Docs/WORLD/preuves/AUDIT_LIDAR_HD.md] ; campagne/dalle/millésime non affichés et précision absolue non certifiée, `OSM` disponibilité locale confirmée autour de la Place de la République / D-013 [audit Docs/WORLD/preuves/AUDIT_OSM.md : `node 338489577` `X=653294.43 m / Y=6863227.57 m`, `way` cyclable Boulevard de Magenta v16, `way 63645082` Bâtiment v8] ; qualité en observation préliminaire, ID/coordonnées `way` à compléter et précision absolue non certifiée ; `RGE ALTI` traité comme source complémentaire éventuelle après ce cadre).
 - **Phase 0** : Ouverte. **Phase 1** : Non démarrée. Aucun téléchargement, aucune modélisation, aucun import Unreal Engine.
 
