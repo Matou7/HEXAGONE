@@ -22,11 +22,12 @@
 - **Limites de qualification :** la précision absolue locale sur `D-013` reste non certifiée tant qu'une confrontation à des points de contrôle indépendants n'est pas réalisée ; les futurs recouvrements avec `BD ORTHO`, `LiDAR HD` et `OSM` mesureront uniquement des écarts relatifs inter-couches.
 
 ## 4. Vérification locale sur D-013 (disponibilité, attributs et calage relatif)
-- **Emprise contrôlée :** `X = [652 832 ; 653 832]`, `Y = [6 862 741 ; 6 863 741]` (`EPSG:2154`, centre `X = 653 332 m`, `Y = 6 863 241 m`, Place de la République / Paris 75011).
-- **Mode de consultation :** consultation ponctuelle de couche et d'info-bulles sur `cartes.gouv.fr/explor` (`Phase 0`, sans téléchargement massif ni import Unreal Engine 5).
-- **Millésime / date de couche relevée localement :** à renseigner depuis les métadonnées de couche ou les attributs d'objets consultés.
-- **Alignement visuel relatif avec `BD ORTHO` (`27-08-2024`, `20 cm`) :** à consigner (alignement général des toitures/emprises et axes de voirie ; mesure uniquement un écart relatif inter-couches, non une précision absolue).
+- **Emprise contrôlée :** `X = [652 832 ; 653 832]`, `Y = [6 862 741 ; 6 863 741]` (`EPSG:2154`, centre `X = 653 332 m`, `Y = 6 863 241 m`, Place de la République / Paris 75011 et abords `75103`).
+- **Mode de consultation :** consultation ponctuelle des couches `BD TOPO® Bâtiment` et `BD TOPO® Réseau routier` sur `cartes.gouv.fr/explor` au-dessus des photographies aériennes (`Phase 0`, sans téléchargement massif ni import Unreal Engine 5).
+- **Millésime / date relevée localement :** pas de millésime global unique affiché dans le panneau couche ; dates d'objets relevées telles quelles (date_modification: Feb 28, 2019 sur le bâtiment ; date_modification: Dec 14, 2024 sur le tronçon de route).
+- **Alignement visuel relatif avec `BD ORTHO` (27-08-2024, 20 cm) :** correspondance visuelle générale avec le tissu bâti et la voirie autour de la Place de la République (mesure un écart relatif inter-couches, sans certifier la précision absolue).
 
-| Objet / Repère local sur D-013 | Classe / Thème (`BATIMENT`, `TRONCON_DE_ROUTE`, etc.) | Attributs relevés (`HAUTEUR`, altitudes, dates) | Cohérence visuelle avec `BD ORTHO` | Limites constatées |
+| Objet / Repère local sur D-013 | Classe / Thème | Attributs relevés tels quels | Cohérence visuelle avec `BD ORTHO` | Limites constatées |
 |---|---|---|---|---|
-| *Aucun objet encore consigné* | À relever | À relever | À vérifier | Disponibilité locale et qualité locale non encore évaluées sur `D-013` |
+| `BATIMENT0000000245187724` | `BD TOPO® Bâtiment` | `nature: Indifférenciée`, `usage_1: Résidentiel`, `usage_2: Commercial et services`, `hauteur: 22.7`, `altitude_minimale_sol: 35.0`, `altitude_minimale_toit: 57.7`, `precision_planimetrique: 3.0`, `precision_altimetrique: 2.5`, `date_modification: Feb 28, 2019`, `identifiants_rnb: AGAXWM8BTR8P` | Cohérence visuelle relative globale avec l'emprise bâtie visible | `precision_planimetrique: 3.0` et `precision_altimetrique: 2.5` sur l'objet ; pas de certification absolue |
+| `TRONROUT0000000338279029` | `BD TOPO® Réseau routier` | `nature: Route à 2 chaussées`, `nom_voie_ban_gauche`/`droite: Rue du Temple` (`R DU TEMPLE`), `insee_commune: 75103`, `largeur_de_chaussee: 5.0`, `precision_planimetrique: 20.0`, `precision_altimetrique: 1.5`, `date_modification: Dec 14, 2024` | Cohérence visuelle relative globale avec la voirie du secteur | `precision_planimetrique: 20.0` (`Calculé`) sur ce tronçon ; pas de certification absolue |
