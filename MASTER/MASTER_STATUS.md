@@ -7,7 +7,7 @@
 - [x] Vision, contraintes, architecture cible et gouvernance documentées.
 - [x] Procédure de transmission inter-IA ajoutée au dépôt.
 - [x] Méthode de bilan et d'orientation stratégique en fin de palier documentée.
-- [x] Contrôle GitHub Actions du dépôt vérifié avec un résultat enregistré. (Dernier contrôle : `Run #66` — `SUCCESS` sur `3216e32` ; précédents : `Run #63` sur `da2bf13`, `Run #64` sur `edbce70`)
+- [x] Contrôle GitHub Actions du dépôt vérifié avec un résultat enregistré. (Dernier contrôle : `Run #69` — `SUCCESS` sur `db94bbf` ; précédents : `Run #63` sur `da2bf13`, `Run #64` sur `edbce70`, `Run #66` sur `3216e32`, `Run #67` sur `b19c8e6`, `Run #68` sur `a497fad`)
 - [ ] Version exacte d'Unreal Engine choisie.
 - [ ] Projet Unreal créé.
 - [ ] Prototype jouable de la zone pilote.
@@ -47,9 +47,9 @@ Un statut COMPILÉ, TESTÉ ou VALIDÉ exige une preuve : date, commit, environne
 - **Phase 0** : Clôturée avec réserves. **Phase 1** : Non démarrée. Aucun téléchargement, aucune modélisation, aucun import Unreal Engine.
 
 ## Synchronisation audit & CI (2026-12-05)
-- **Branche active :** `docs/socle-fondateur` (`main` non modifiée ; `91` commits d'avance / `0` de retard sur `origin/main` au commit `b19c8e6`).
-- **HEAD distant actuel :** `b19c8e6` (`docs(phase0): fix post-closure sync, accents, main SHA proof and I-001..I-010 details`, parent `3216e32`).
-- **Dernier commit de clôture audité :** `3216e32` (clôture formelle de `Phase 0` avec réserves, contrôl?e par `Run #66` — `SUCCESS`).
-- **Dernier contrôle CI observé :** `Run #67` — `SUCCESS` (commit contrôlé : `b19c8e6` ; historique précédent conservé : `Run #63` sur `da2bf13`, `Run #64` sur `edbce70` et `Run #66` sur `3216e32` ; ne vaut pas validation scientifique des données géographiques ni faisabilité moteur).
-- **Emprise active :** `D-013` (`X = [652 832 ; 653 832]`, `Y = [6 862 741 ; 6 863 741]`, `EPSG:2154`, `1 000 m × 1 000 m`).
-- **État des étapes et bilan :** `Phase 0` **clôturée avec réserves** (bilan archivé dans `Docs/WORLD/bilans/BILAN_PHASE_0.md` ; critères de sortie enrichis dans `MASTER/MASTER_ROADMAP.md`) ; `I-002` résolue avec réserve de précision absolue ; `I-003` **ouverte** ; `Phase 1` **verrouillée / non démarrée** ; aucun téléchargement massif ni import Unreal Engine 5.
+- **Branche active :** `docs/socle-fondateur` (`main` non modifiée ; `93` commits d'avance / `0` de retard sur `origin/main` au commit `db94bbf`).
+- **HEAD distant actuel :** `db94bbf` (`docs(perf): record baseline hardware diagnostic and multi-PC Windows portability rules (I-009)`, parent `a497fad`).
+- **Dernier commit de clôture de palier audité :** `3216e32` (clôture formelle de `Phase 0` avec réserves, contrôlée par `Run #66` — `SUCCESS`).
+- **Dernier contrôle CI observé :** `Run #69` — `SUCCESS` (commit contrôlé : `db94bbf` ; historique précédent conservé : `Run #63` sur `da2bf13`, `Run #64` sur `edbce70`, `Run #66` sur `3216e32`, `Run #67` sur `b19c8e6` et `Run #68` sur `a497fad` ; ne vaut pas validation scientifique des données géographiques ni faisabilité moteur).
+- **Emprise active :** `D-013` (`X = [652 832 ; 653 832]`, `Y = [6 862 741 ; 6 863 741]`, `EPSG:2154`, `1 000 m × 1 000 m`) ; `D-012` marquée `Remplacée` ; `D-010` et `D-011` conservées.
+- **État des étapes et issues :** `Phase 0` **clôturée avec réserves** (bilan archivé dans `Docs/WORLD/bilans/BILAN_PHASE_0.md` ; critères de sortie enrichis dans `MASTER/MASTER_ROADMAP.md`) ; `I-002` résolue avec réserve de précision absolue ; `I-003` **ouverte** ; `I-009` **ouverte** (diagnostic matériel de référence et règles de portabilité multi-PC Windows consignés dans `MASTER/MASTER_PERFORMANCE.md`, plafonds provisoires non validés par mesure) ; `Phase 1` **verrouillée / non démarrée** ; aucun téléchargement massif ni import Unreal Engine 5.
