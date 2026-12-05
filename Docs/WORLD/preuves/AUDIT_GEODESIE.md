@@ -2,7 +2,7 @@
 
 - **Emprise active (D-013) :** centre `X = 653 332 m`, `Y = 6 863 241 m`, `EPSG:2154`, bornes `X = [652 832 ; 653 832]`, `Y = [6 862 741 ; 6 863 741]`, `1 000 m × 1 000 m` (Paris 75011 / Place de la République).
 - **Rôle transversal :** évaluer un ancrage absolu indépendant (distinct des écarts relatifs entre `BD ORTHO`, `BD TOPO`, `LiDAR HD` et `OSM` qui peuvent partager un même décalage).
-- **Statut de qualification :** Non vérifiée (protocole d'audit initialisé ; aucun repère géodésique ou de nivellement encore identifié ni relevé sur `D-013`).
+- **Statut de qualification :** Non vérifiée (Serveur de Fiches IGN signalé en maintenance ; aucun repère géodésique ou de nivellement local relevé ni validé sur `D-013` ; précision absolue locale non certifiée).
 
 ## 1. Niveaux de preuve exiges
 - **1. Produit national documenté :** spécifications officielles, systèmes de référence (`EPSG:2154` / `IGN69`) et licences décrits.
@@ -18,8 +18,8 @@
 
 ## 3. Relevé des repères IGN consultés autour de D-013
 - **Emprise de recherche :** `X = [652 832 ; 653 832]`, `Y = [6 862 741 ; 6 863 741]` (`EPSG:2154` / `IGN69`) et abords immédiats de la Place de la République (Paris 75011).
-- **Consultation :** fiches officielles IGN (Réseau Géodésique Français / Nivellement Général de la France via `cartes.gouv.fr` / fiches signalétiques IGN), sans téléchargement massif.
+- **Constat d'accès :** Serveur de Fiches IGN signalé en maintenance ; aucun repère local autour de `D-013` n'a pu être relevé ni validé à ce stade.
 
 | Identifiant / Matricule | Type (Planimétrie XY / Nivellement Z) | Coordonnées & CRS (`EPSG:2154` / `IGN69`) | Précision officielle | État fiche & visibilité `cpaut.png` | Exploitabilité et limites |
 |---|---|---|---|---|---|
-| *Aucun repère encore consigné* | À relever | À relever | À relever | À vérifier | Protocole initialisé ; aucune certification absolue tant que les fiches ne sont pas archivées |
+| *Aucun repère relevé* | Non déterminé | Non déterminé | Non déterminé | Serveur de Fiches IGN en maintenance ; non vérifié sur `cpaut.png` | Non exploitable à ce stade ; aucune certification absolue locale sur `D-013` |
