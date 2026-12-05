@@ -22,17 +22,17 @@ Régression, sauvegardes, performances, stabilité et expérience. **Sortie :** 
 
 ## Plus tard
 Évaluer le multijoueur seulement après validation du solo. Aucun réseau dans le socle initial.
-## Cadrage actif — D-013 (Phase 0 ouverte, Phase 1 non démarrée)
+## Cadrage actif — D-013 (Phase 0 clôturée avec réserves — Phase 1 verrouillée / non démarrée)
 
 - **Référence active (D-013 — Option 2 / Variante B)** : centre X = 653 332 m, Y = 6 863 241 m (EPSG:2154), bornes X = [652 832 ; 653 832], Y = [6 862 741 ; 6 863 741], emprise 1 000 m x 1 000 m (D-012 marquée Remplacée).
 - **État des issues** : I-002 résolue sur définition géométrique et documentaire (précision absolue du géoréférencement non certifiée) ; I-003 ouverte (audit dans l'ordre officiel BD ORTHO → BD TOPO → LiDAR HD → OSM sur le carré D-013, avec la géodésie en contrôle transversal ; RGE ALTI en complément éventuel).
 - **Garde-fous** : aucun téléchargement sans autorisation explicite, aucune modélisation, aucun import Unreal Engine, Phase 1 non démarrée.
 
-## Criteres de sortie de Phase 0 (enrichis ? 2026-12-05)
-La cloture formelle de la **Phase 0** ne se limite pas au seul `perimetre pilote approuve` ; elle exige :
-- **Vision et perimetre :** perimetre du projet et emprise pilote `D-013` (`X = [652 832 ; 653 832]`, `Y = [6 862 741 ; 6 863 741]`, `EPSG:2154`, `1 000 m x 1 000 m`, Republique + extension Canal Saint-Martin) approuves ; `D-012` marquee `Remplacee` ; `D-010` et `D-011` conservees.
-- **Budget et mode solo :** contrainte `0 EUR` (aucun achat logiciel obligatoire, aucun serveur payant requis pour le solo) et absence de telechargement massif documentees.
-- **Architecture cible et limites :** architecture cible, dependances et limites connues (dont absence de faisabilite moteur / projet Unreal en Phase 0) explicitees.
-- **Decisions fondatrices et issues :** decisions `D-001` a `D-013` tracees et etat individuel des issues `I-001` a `I-010` consigne.
-- **Audits geographiques et licences :** cinq sources (`BD ORTHO`, `BD TOPO`, `LiDAR HD`, `OSM`, `Geodesie`) auditees avec reserves et isolation stricte des licences (`Licence Ouverte Etalab 2.0` vs `ODbL 1.0`).
-- **Risques residuels et cloture :** inventaire des risques/inconnues, acceptation explicite des risques residuels et decision formelle de cloture de `Phase 0` (distincte de toute ouverture de `Phase 1`, qui reste verrouillee jusqu'a decision explicite).
+## Critères de sortie de Phase 0 (enrichis — 2026-12-05)
+La clôture formelle de la **Phase 0** ne se limite pas au seul `périmètre pilote approuvé` ; elle exige :
+- **Vision et périmètre :** périmètre du projet et emprise pilote `D-013` (`X = [652 832 ; 653 832]`, `Y = [6 862 741 ; 6 863 741]`, `EPSG:2154`, `1 000 m × 1 000 m`, République + extension Canal Saint-Martin) approuvés ; `D-012` marquée `Remplacée` ; `D-010` et `D-011` conservées.
+- **Budget et mode solo :** contrainte `0 €` (aucun achat logiciel obligatoire, aucun serveur payant requis pour le solo) et absence de téléchargement massif documentées.
+- **Architecture cible et limites :** architecture cible, dépendances et limites connues (dont absence de faisabilité moteur / projet Unreal en Phase 0) explicitées.
+- **Décisions fondatrices et issues :** décisions `D-001` à `D-013` tracées et état individuel des issues `I-001` à `I-010` consigné.
+- **Audits géographiques et licences :** cinq sources (`BD ORTHO`, `BD TOPO`, `LiDAR HD`, `OSM`, `Géodésie`) auditées avec réserves et isolation stricte des licences (`Licence Ouverte Etalab 2.0` vs `ODbL 1.0`).
+- **Risques résiduels et clôture :** inventaire des risques/inconnues, acceptation explicite des risques résiduels et décision formelle de clôture de `Phase 0` (distincte de toute ouverture de `Phase 1`, qui reste verrouillée jusqu'à décision explicite).

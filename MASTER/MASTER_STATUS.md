@@ -7,7 +7,7 @@
 - [x] Vision, contraintes, architecture cible et gouvernance documentées.
 - [x] Procédure de transmission inter-IA ajoutée au dépôt.
 - [x] Méthode de bilan et d'orientation stratégique en fin de palier documentée.
-- [x] Contrôle GitHub Actions du dépôt vérifié avec un résultat enregistré. (Run #63 (SUCCESS ; commit de reference da2bf13)
+- [x] Contrôle GitHub Actions du dépôt vérifié avec un résultat enregistré. (Dernier contrôle : `Run #66` — `SUCCESS` sur `3216e32` ; précédents : `Run #63` sur `da2bf13`, `Run #64` sur `edbce70`)
 - [ ] Version exacte d'Unreal Engine choisie.
 - [ ] Projet Unreal créé.
 - [ ] Prototype jouable de la zone pilote.
@@ -44,16 +44,11 @@ Un statut COMPILÉ, TESTÉ ou VALIDÉ exige une preuve : date, commit, environne
 
 - **I-002** : Résolu sur définition géométrique et documentaire (D-013 active : X = 653 332 m, Y = 6 863 241 m, EPSG:2154, bornes X = [652 832 ; 653 832], Y = [6 862 741 ; 6 863 741]), avec **précision absolue du géoréférencement non certifiée**. D-012 marquée Remplacée.
 - **I-003** : Ouverte (ordre officiel : `BD ORTHO` vérifiée avec réserves [preuve `Docs/WORLD/preuves/cpaut.png` archivée ; audit Docs/WORLD/preuves/AUDIT_BD_ORTHO.md et Licence Ouverte Etalab 2.0 documentés ; précision planimétrique absolue locale reste non certifiée], `BD TOPO` disponibilité locale confirmée sur D-013 [audit Docs/WORLD/preuves/AUDIT_BD_TOPO.md : `BATIMENT0000000245187724`, `TRONROUT0000000338279029`] ; qualité en observation préliminaire et précision absolue non certifiée, `LiDAR HD` vérifiée avec réserves sur D-013 [audit Docs/WORLD/preuves/AUDIT_LIDAR_HD.md : `MNS` visible sur D-013, fiche XML `IGNF_MNT-LIDAR-HD` et carte au `03/12/2026` consignées] ; campagne/dalle/millésime locaux, disponibilité effective sur le carré de 1 km2, nuage classifié vérifié et précision absolue non certifiés, `OSM` disponibilité locale confirmée autour de la Place de la République / D-013 [audit Docs/WORLD/preuves/AUDIT_OSM.md : `node 338489577` `X=653294.43 m / Y=6863227.57 m`, `way` cyclable Boulevard de Magenta v16, `way 63645082` Bâtiment v8] ; qualité en observation préliminaire, ID/coordonnées `way` à compléter et précision absolue non certifiée ; `Géodésie` vérifiée avec réserves au `2026-12-05` [audit Docs/WORLD/preuves/AUDIT_GEODESIE.md : anomalies d'accès/`429` sur `cartes.gouv.fr` consignées, complétées par 8 repères de nivellement `EN SERVICE` (`2011`) autour de `Place de la République` sur `D-013` via Paris Data `plan-de-voirie-repere-de-nivellement` (ODbL), avec `ALTITUDE_NVP` et `ALTITUDE_IGN69` distincts et reprojetés `EPSG:2154` ; précision planimétrique absolue `XY` cartographique non certifiée et rattachement géodésique IGN complet non établi] ; `RGE ALTI` traité comme source complémentaire éventuelle après ce cadre).
-- **Phase 0** : Cl?tur?e avec r?serves. **Phase 1** : Non démarrée. Aucun téléchargement, aucune modélisation, aucun import Unreal Engine.
+- **Phase 0** : Clôturée avec réserves. **Phase 1** : Non démarrée. Aucun téléchargement, aucune modélisation, aucun import Unreal Engine.
 
 ## Synchronisation audit & CI (2026-12-05)
-- **Branche active :** `docs/socle-fondateur` (`main` non modifiée ; `88` commits d'avance / `0` de retard sur `main`).
-- **Dernier commit :** `edbce70` (docs(status): align MASTER_STATUS CI reference with Run #63 on da2bf13, parent `da2bf13`).
-- **Dernier contrôle CI observé :** `Run #64` — `SUCCESS` (contrôle documentaire observé sur `docs/socle-fondateur` suite au push de `edbce70`, sans valoir validation scientifique des données géographiques).
-- **Emprise active :** `D-013` (`X = [652 832 ; 653 832]`, `Y = [6 862 741 ; 6 863 741]`, `EPSG:2154`, `1 000 m x 1 000 m`).
-- **Etat des etapes :** `I-002` résolue avec réserve de précision absolue ; `I-003` **ouverte** ; `Phase 0` **cl?tur?e avec r?serves** ; `Phase 1` **verrouillée / non démarrée** ; aucun téléchargement massif ni import Unreal Engine 5.
-
-## Cloture documentaire Phase 0 (2026-12-05)
-- **Phase 0 :** **Cloturee avec reserves** (bilan archive dans `Docs/WORLD/bilans/BILAN_PHASE_0.md` ; criteres de sortie enrichis dans `MASTER/MASTER_ROADMAP.md`).
-- **Issues cles :** `I-002` resolue avec reserve de precision absolue ; `I-003` **ouverte** (sous-risques `LiDAR HD` local, `OSM` `way` incomplets, precision `XY` non certifiee, controle terrain 2026 reporte, faisabilite moteur hors perimetre de Phase 0).
-- **Phase 1 & main :** `Phase 1` **verrouillee / non demarree** ; `main` **hors perimetre / non modifiee** ; aucun telechargement massif ni import Unreal Engine 5.
+- **Branche active :** `docs/socle-fondateur` (`main` non modifiée ; `90` commits d'avance / `0` de retard sur `origin/main` au commit `3216e32`).
+- **Dernier commit de clôture audité :** `3216e32` (`docs(phase0): close Phase 0 with reservations and archive formal review`, parent `f17b743`).
+- **Dernier contrôle CI observé :** `Run #66` — `SUCCESS` (contrôle documentaire sur `3216e32` ; historique précédent : `Run #63` sur `da2bf13` et `Run #64` sur `edbce70` ; ne vaut pas validation scientifique des données géographiques).
+- **Emprise active :** `D-013` (`X = [652 832 ; 653 832]`, `Y = [6 862 741 ; 6 863 741]`, `EPSG:2154`, `1 000 m × 1 000 m`).
+- **État des étapes et bilan :** `Phase 0` **clôturée avec réserves** (bilan archivé dans `Docs/WORLD/bilans/BILAN_PHASE_0.md` ; critères de sortie enrichis dans `MASTER/MASTER_ROADMAP.md`) ; `I-002` résolue avec réserve de précision absolue ; `I-003` **ouverte** ; `Phase 1` **verrouillée / non démarrée** ; aucun téléchargement massif ni import Unreal Engine 5.
